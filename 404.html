@@ -1,103 +1,67 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="no-js">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Página não encontrada. Meridiem Inc.</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Página não encontrada · Meridiem Inc.</title>
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#12307D">
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgcng9IjIyIiBmaWxsPSIjMTI0QkNDIi8+PHBhdGggZD0iTTUwIDEyIDY0IDUwSDM2WiIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik0zNiA1MGgyOEw1MCA4OFoiIGZpbGw9IiNEOTQ1NkMiLz48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSI2LjUiIGZpbGw9IiMxMjRCQ0MiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIzIi8+PC9zdmc+Cg==">
+<link rel="stylesheet" href="/assets/site.css">
 <style>
-@font-face { font-family: "Arimo"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("/fonts/arimo-latin.woff2") format("woff2"); }
-@font-face { font-family: "Carlito"; font-style: normal; font-weight: 400; font-display: swap; src: url("/fonts/carlito-400-latin.woff2") format("woff2"); }
-@font-face { font-family: "Carlito"; font-style: normal; font-weight: 700; font-display: swap; src: url("/fonts/carlito-700-latin.woff2") format("woff2"); }
-
-:root {
-  --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px;
-  --text-sm: 1rem; --text-md: 1.125rem; --text-lg: 1.25rem; --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem); --text-display: clamp(2.75rem, 5vw + 1rem, 5.25rem);
-  --brand-navy: #12307D; --brand-magenta: #D9456C; --brand-terracotta: #D19977; --brand-peach: #FFDEA6;
-  --color-band: var(--brand-navy); --color-band-ink: #FFF3DE; --color-band-sun: var(--brand-peach);
-  --color-accent: #C63A60; --color-accent-ink: #FFF9EE;
-  --font-display: Arial, "Arimo", "Liberation Sans", Helvetica, sans-serif; --font-body: Calibri, "Carlito", "Segoe UI", sans-serif;
-  --container: 1440px; --gutter: 64px; --radius-pill: 999px; --rule-bar: 2px;
-  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --dur-micro: 120ms; --dur-short: 220ms;
-}
-
-*, *::before, *::after { box-sizing: border-box; }
-html, body { overflow-x: clip; }
-body { position: relative; display: flex; flex-direction: column; min-height: 100dvh; margin: 0; overflow-y: clip; background: var(--color-band); color: var(--color-band-ink); font-family: var(--font-body); font-size: var(--text-md); line-height: 1.55; -webkit-font-smoothing: antialiased; }
-::selection { background: var(--color-accent); color: var(--color-accent-ink); }
-a { color: inherit; }
-:focus-visible { outline: 2px solid var(--color-band-sun); outline-offset: 2px; }
-.container { position: relative; z-index: 1; width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
-
-.brand { display: inline-flex; align-items: center; gap: var(--space-sm); min-height: 72px; font: 700 var(--text-lg)/1 var(--font-display); letter-spacing: -0.02em; text-decoration: none; white-space: nowrap; }
-.brand svg { flex: none; display: block; width: 36px; height: 36px; }
-
-main { flex: 1; display: flex; align-items: center; padding-block: var(--space-xl) var(--space-3xl); }
-h1 { margin: 0; max-width: 16ch; font: 700 var(--text-display)/1.05 var(--font-display); letter-spacing: -0.02em; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
-p { max-width: 46ch; margin: var(--space-lg) 0 0; font-size: var(--text-lead); line-height: 1.45; text-wrap: pretty; }
-
-.route { display: block; width: min(100%, 680px); height: auto; margin-top: var(--space-xl); overflow: visible; }
-.route path { fill: none; stroke: var(--brand-terracotta); stroke-width: 2; vector-effect: non-scaling-stroke; stroke-linecap: round; }
-.route .plan { stroke-dasharray: 6 7; }
-.route .new { stroke: var(--color-band-sun); }
-.route circle { fill: var(--color-band); stroke: var(--color-band-sun); stroke-width: 2; vector-effect: non-scaling-stroke; }
-.route circle.key { fill: var(--brand-magenta); stroke: var(--brand-magenta); }
-.route text { fill: var(--color-band-ink); font-family: var(--font-body); font-weight: 700; font-size: 16px; }
-
-.actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm) var(--space-xl); margin-top: var(--space-xl); }
-.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 var(--space-xl); border-radius: var(--radius-pill); background: var(--color-accent); color: var(--color-accent-ink); font: 700 var(--text-lg)/1 var(--font-display); text-decoration: none; white-space: nowrap; transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
-.btn:hover { background: var(--color-band-sun); color: var(--brand-navy); }
-.btn:active { transform: translateY(1px); }
-.link { display: inline-flex; align-items: center; min-height: 44px; font: 700 var(--text-lg)/1 var(--font-body); text-decoration: underline; text-decoration-thickness: var(--rule-bar); text-underline-offset: 0.3em; transition: color var(--dur-short) var(--ease-out); }
-.link:hover { color: var(--color-band-sun); }
-.link:active { transform: translateY(1px); }
-
-.sun { position: absolute; right: -160px; bottom: -200px; width: 420px; height: 420px; border-radius: 50%; background: var(--brand-peach); box-shadow: 0 0 0 46px var(--brand-terracotta), 0 0 0 92px var(--brand-magenta); pointer-events: none; }
-
-@media (max-width: 60rem) { :root { --gutter: 24px; } }
-@media (max-width: 40rem) {
-  :root { --gutter: 16px; }
-  .sun { width: 220px; height: 220px; right: -120px; bottom: -130px; box-shadow: 0 0 0 26px var(--brand-terracotta), 0 0 0 52px var(--brand-magenta); }
-}
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { transition-duration: 0.01ms !important; }
-}
+.lost { position: relative; min-height: 100dvh; display: grid; align-items: center; padding: 140px 0 160px; overflow: clip; background: var(--navy); color: var(--on-navy); }
+.lost h1 { max-width: 14ch; font-size: clamp(2.5rem, 5.5vw, 5rem); font-weight: 650; line-height: 1; letter-spacing: -0.045em; }
+.lost .lead { max-width: 44ch; margin-top: 24px; font-size: 1.25rem; color: var(--on-navy-2); }
+.lost .route-404 { width: 100%; max-width: 620px; margin-top: 40px; overflow: visible; }
+.route-404 .plan { fill: none; stroke: var(--on-navy-rule); stroke-width: 2; stroke-dasharray: 6 8; }
+.route-404 .new { fill: none; stroke: var(--peach); stroke-width: 3; stroke-linecap: round; }
+.route-404 circle { fill: var(--navy); stroke: var(--peach); stroke-width: 2; }
+.route-404 .key { fill: var(--magenta); stroke: none; }
+.route-404 text { fill: var(--magenta); font: 700 26px var(--hand); }
+.lost .ctas { margin-top: 40px; }
+.lost .link { color: var(--on-navy); }
 </style>
+<script>document.documentElement.classList.replace("no-js","js")</script>
 </head>
 <body>
-
-<div class="container">
-  <a class="brand" href="/">
-    <svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#124BCC"/><path d="M50 12 L68 50 L32 50 Z" fill="#fff"/><path d="M32 50 L68 50 L50 90 Z" fill="#D9456C"/><circle cx="50" cy="50" r="10.5" fill="#fff"/><circle cx="50" cy="50" r="6" fill="#124BCC"/></svg>
-    <span>Meridiem Inc.</span>
-  </a>
-</div>
-
-<main>
-  <div class="container">
-    <h1>Esta página saiu da rota.</h1>
-    <p>O endereço não existe ou mudou de lugar. Quando um sinal muda a leitura, a rota se revisa, inclusive aqui.</p>
-
-    <svg class="route" viewBox="0 0 680 140" aria-hidden="true">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 100 100"><rect width="100" height="100" rx="22" fill="#124BCC"/><path d="M50 12 L68 50 L32 50 Z" fill="#fff"/><path d="M32 50 L68 50 L50 90 Z" fill="#D9456C"/><circle cx="50" cy="50" r="10.5" fill="#fff"/><circle cx="50" cy="50" r="6" fill="#124BCC"/></symbol>
+  <symbol id="arrow" viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 L21 21"/></symbol>
+  <symbol id="i-social" viewBox="0 0 24 24"><path d="M4 5.5 h16 v10 h-9 l-5 4 v-4 h-2 z"/><path d="M8 10.5 h8"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8 h14 l-1.2 12 H6.2 z"/><path d="M9 8 V6.5 a3 3 0 0 1 6 0 V8"/></symbol>
+  <symbol id="i-ai" viewBox="0 0 24 24"><path d="M12 3 L13.8 9.2 L20 11 L13.8 12.8 L12 19 L10.2 12.8 L4 11 L10.2 9.2 Z"/><path d="M19 17.5 l0.7 1.8 1.8 0.7 -1.8 0.7 -0.7 1.8 -0.7 -1.8 -1.8 -0.7 1.8 -0.7 z"/></symbol>
+  <symbol id="i-team" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19 c0.8-3.4 3-5 5.5-5 s4.7 1.6 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2 c2.4-0.4 4.3 1 5 3.8"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14 a4 4 0 0 0 5.7 0 l3-3 a4 4 0 0 0-5.7-5.7 l-1 1"/><path d="M14 10 a4 4 0 0 0-5.7 0 l-3 3 a4 4 0 0 0 5.7 5.7 l1-1"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><path d="M16.75 13.5 v6.5 M13.5 16.75 h6.5"/></symbol>
+  <symbol id="curl" viewBox="0 0 52 26"><path d="M50 20 C 36 24, 18 22, 6 8 M6 8 L7 17 M6 8 L15 9"/></symbol>
+  <symbol id="thru" viewBox="0 0 40 20"><path d="M2 10 C 12 4, 24 16, 34 10 M28 4 L35 10 L28 16"/></symbol>
+</svg>
+<nav class="nav" aria-label="Principal">
+  <div class="wrap">
+    <a class="brand" href="/"><svg aria-hidden="true"><use href="#mark"/></svg>Meridiem Inc.</a>
+    <a class="btn btn--small" style="margin-left:auto" href="https://docs.google.com/forms/d/e/1FAIpQLSdtJdCg42nlijLU7KstXG8F1cCMGNYp1APBVaBCUGAXgpNaXQ/viewform" target="_blank" rel="noopener">Agende uma conversa<span class="arrow" aria-hidden="true"><svg width="14" height="14"><use href="#arrow"/></svg></span></a>
+  </div>
+</nav>
+<main class="lost">
+  <div class="sun" aria-hidden="true"></div>
+  <div class="wrap">
+    <h1>Esta página saiu da <span class="mark">rota.<svg viewBox="0 0 200 30" preserveAspectRatio="none" aria-hidden="true"><path d="M4 20 C 50 8, 120 6, 196 14"/></svg></span></h1>
+    <p class="lead">O endereço não existe ou mudou de lugar. Quando um sinal muda a leitura, a rota se revisa, inclusive aqui.</p>
+    <svg class="route-404" viewBox="0 0 680 150" aria-hidden="true">
       <path class="plan" d="M8 46 L520 46"/>
       <path class="new" d="M8 46 C180 46 220 110 400 110 L664 110"/>
       <circle cx="8" cy="46" r="6"/>
-      <circle cx="240" cy="46" r="7" class="key"/>
+      <circle cx="240" cy="46" r="8" class="key"/>
       <circle cx="664" cy="110" r="7"/>
-      <text x="240" y="26" text-anchor="middle">aqui</text>
-      <text x="664" y="136" text-anchor="end">início</text>
+      <text x="240" y="24" text-anchor="middle">aqui</text>
+      <text x="664" y="146" text-anchor="end">início</text>
     </svg>
-
-    <div class="actions">
-      <a class="btn" href="/">Voltar ao início</a>
-      <a class="link" href="mailto:comercial@meridieminc.com.br?subject=Agendar%20uma%20conversa">Agende uma conversa</a>
+    <div class="ctas">
+      <a class="btn" href="/">Voltar ao início<span class="arrow" aria-hidden="true"><svg width="16" height="16"><use href="#arrow"/></svg></span></a>
+      <a class="link" href="/metodo/">Conhecer o método <span aria-hidden="true">→</span></a>
     </div>
   </div>
 </main>
-
-<div class="sun" aria-hidden="true"></div>
-
 </body>
 </html>

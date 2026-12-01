@@ -1,460 +1,350 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Meridiem Inc. Growth Partner com foco em soluções de inteligência. Inteligência para decidir, com clareza.">
-<title>Meridiem Inc.</title>
+<title>Meridiem Inc. · Inteligência para decidir, com clareza</title>
+<meta name="description" content="Growth Partner de inteligência para PMEs e agências. A Meridiem mostra por que os números se movem e o que fazer primeiro, dentro do que a sua empresa consegue executar.">
 <meta name="theme-color" content="#12307D">
 <link rel="canonical" href="https://meridieminc.com.br/">
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgcng9IjIyIiBmaWxsPSIjMTI0QkNDIi8+PHBhdGggZD0iTTUwIDEyIDY0IDUwSDM2WiIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik0zNiA1MGgyOEw1MCA4OFoiIGZpbGw9IiNEOTQ1NkMiLz48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSI2LjUiIGZpbGw9IiMxMjRCQ0MiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIzIi8+PC9zdmc+Cg==">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Meridiem Inc.">
 <meta property="og:url" content="https://meridieminc.com.br/">
-<meta property="og:title" content="Meridiem Inc. Inteligência para decidir, com clareza.">
-<meta property="og:description" content="Growth Partner com foco em soluções de inteligência. O marketing aprendeu a medir o consumidor melhor do que aprendeu a entendê-lo.">
+<meta property="og:title" content="O dashboard melhora. O negócio, não. · Meridiem Inc.">
+<meta property="og:description" content="Growth Partner de inteligência para PMEs e agências. A Meridiem mostra por que os números se movem e o que fazer primeiro.">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:image" content="https://meridieminc.com.br/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Meridiem Inc. Inteligência para decidir, com clareza.">
+<meta property="og:image:alt" content="O dashboard melhora. O negócio, não. Meridiem Inc., inteligência para decidir, com clareza.">
 <meta name="twitter:card" content="summary_large_image">
-<style>
-/* Hallmark · shape: Long Document (a tese como memo, seções com objetos próprios) · genre: editorial · theme: Solstice (deal 3/3, seed institucional-parceiro-crescimento-que-0feb·d33a9a38·2026-11-07·r0) · redesign: full
- * hero: Poster · nav: edge-aligned · footer: colophon block · imagery: photographs · signature: a imagem da agulha em tela cheia, sinais dispersos que viram rota · solstice: long-light, tinta navy, sinal magenta · draw: 6c0fd2
- * axes: light/grotesk-sans/warm · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
-/* Hallmark · pre-emit critique: P5 H4 E4 S4 R4 V4 · weakest: H, a página ainda carrega muito conteúdo; a tese abre e cada seção tem um objeto próprio */
-/* Hallmark · waive 1 · Arial e Calibri declarados no brandbook da Meridiem · a marca define o par Arial Bold e Calibri, servido com Arimo e Carlito */
-/* Hallmark · dismissed 41 · paper-2 só escurece no tema escuro, onde a tinta do corpo já troca junto pelo token */
-@font-face { font-family: "Arimo"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("fonts/arimo-latin.woff2") format("woff2"); }
-@font-face { font-family: "Carlito"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/carlito-400-latin.woff2") format("woff2"); }
-@font-face { font-family: "Carlito"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/carlito-700-latin.woff2") format("woff2"); }
-:root {
-  color-scheme: light;
-  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
-  --text-xs: 0.875rem; --text-sm: 1rem; --text-md: 1.125rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
-  --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem); --text-display: clamp(2.75rem, 5vw + 1rem, 5.25rem); --text-poster: clamp(3rem, 6.2vw, 5.75rem);
-  --text-section: clamp(2rem, 2.5vw + 1rem, 3.5rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem); --text-hero-lead: clamp(1.25rem, 1vw + 1rem, 1.625rem);
-  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --dur-micro: 120ms; --dur-short: 220ms;
-  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px; --nav-height: 72px;
-  --z-raised: 10; --z-sticky-nav: 300; --z-toast: 500;
-  /* marca Meridiem: navy, azul, magenta, terracota, pêssego */
-  --brand-navy: #12307D; --brand-blue: #124BCC; --brand-magenta: #D9456C; --brand-terracotta: #D19977; --brand-peach: #FFDEA6;
-  --color-paper: #FFF3DE; --color-paper-2: #FFF9EE; --color-paper-3: var(--brand-peach);
-  --color-ink: var(--brand-navy); --color-ink-2: #223C82; --color-muted: #415385;
-  --color-rule: #EBCFA4; --color-gold: var(--brand-terracotta);
-  --color-accent: #C63A60; --color-accent-hover: var(--brand-navy); --color-accent-hover-ink: #FFF3DE; --color-accent-ink: #FFF9EE; --color-focus: #C63A60;
-  --color-night: #01135A; --color-band: var(--brand-navy); --color-band-ink: #FFF3DE; --color-band-muted: #D5DCF3; --color-band-rule: #4A5F9E; --color-band-sun: var(--brand-peach);
-  --font-display: Arial, "Arimo", "Liberation Sans", Helvetica, sans-serif; --font-body: Calibri, "Carlito", "Segoe UI", sans-serif;
-  --radius-pill: 999px; --rule-hair: 1px; --rule-bar: 2px;
-  --shadow-card: 10px 10px 0 var(--color-paper-3);
-  --tracking-display: -0.02em;
-}
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
-  color-scheme: dark;
-  --color-paper: #0A163D; --color-paper-2: #0F1E52; --color-paper-3: #132460;
-  --color-ink: #FFF3DE; --color-ink-2: #EDE6DA; --color-muted: #B9C2E6; --color-rule: #2C3C84;
-  --color-accent: #EF6A8C; --color-accent-hover: var(--brand-peach); --color-accent-hover-ink: #0A163D; --color-accent-ink: #0A163D; --color-focus: #EF6A8C;
-  --color-band: #132460; --color-band-rule: #3F5196;
-} }
-:root[data-theme="dark"] {
-  color-scheme: dark;
-  --color-paper: #0A163D; --color-paper-2: #0F1E52; --color-paper-3: #132460;
-  --color-ink: #FFF3DE; --color-ink-2: #EDE6DA; --color-muted: #B9C2E6; --color-rule: #2C3C84;
-  --color-accent: #EF6A8C; --color-accent-hover: var(--brand-peach); --color-accent-hover-ink: #0A163D; --color-accent-ink: #0A163D; --color-focus: #EF6A8C;
-  --color-band: #132460; --color-band-rule: #3F5196;
-}
-
-*, *::before, *::after { box-sizing: border-box; }
-html, body { overflow-x: clip; }
-html { scroll-behavior: smooth; scroll-padding-top: var(--nav-height); scrollbar-color: var(--color-muted) var(--color-paper); }
-body { margin: 0; background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body); font-size: var(--text-md); line-height: 1.55; -webkit-font-smoothing: antialiased; }
-::selection { background: color-mix(in oklab, var(--color-gold) 40%, transparent); }
-:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
-a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.16em; }
-h1, h2, h3 { margin: 0; font-family: var(--font-display); font-weight: 700; font-synthesis: none; letter-spacing: var(--tracking-display); line-height: 1.05; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
-h1 { max-width: 13ch; font-size: var(--text-poster); line-height: 1; }
-h2 { max-width: 22ch; font-size: var(--text-section); }
-h3 { max-width: 40ch; font-size: var(--text-title); line-height: 1.2; }
-p { margin: 0; text-wrap: pretty; }
-ul, ol { margin: 0; padding: 0; list-style: none; }
-img { max-width: 100%; height: auto; display: block; }
-svg { display: block; }
-[hidden] { display: none !important; }
-.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
-.lead { font-size: var(--text-lead); line-height: 1.45; max-width: 52ch; color: var(--color-ink-2); }
-.small { font: 700 var(--text-sm)/1.3 var(--font-body); color: var(--color-muted); }
-.note { margin-top: var(--space-xl); max-width: 65ch; color: var(--color-muted); }
-.skip { position: absolute; left: var(--space-md); top: calc(-1 * var(--space-3xl)); z-index: var(--z-toast); padding: var(--space-xs) var(--space-md); background: var(--color-accent); color: var(--color-accent-ink); }
-.skip:focus-visible { top: var(--space-md); }
-
-/* controles */
-.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 var(--space-xl); border: 0; border-radius: var(--radius-pill); background: var(--color-accent); color: var(--color-accent-ink); font: 700 var(--text-lg)/1 var(--font-display); text-decoration: none; white-space: nowrap; cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
-.btn:hover { background: var(--color-accent-hover); color: var(--color-accent-hover-ink); }
-.btn:active { transform: translateY(1px); }
-.on-band .btn:hover, .hero .btn:hover, .nav .btn:hover { background: var(--color-band-sun); color: var(--brand-navy); }
-.btn--small { min-height: 44px; padding: 0 var(--space-lg); font-size: var(--text-md); }
-.link-plain { display: inline-flex; align-items: center; min-height: 44px; font: 700 var(--text-lg)/1 var(--font-body); text-decoration: underline; text-decoration-thickness: var(--rule-bar); text-underline-offset: 0.3em; transition: color var(--dur-short) var(--ease-out); }
-.link-plain:hover { color: var(--color-band-sun); }
-.link-plain:active { transform: translateY(1px); }
-.hero :focus-visible, .on-band :focus-visible, .nav :focus-visible { outline-color: var(--color-band-sun); }
-
-/* nav */
-.nav { position: sticky; top: 0; z-index: var(--z-sticky-nav); margin-bottom: calc(-1 * var(--nav-height)); color: var(--color-band-ink); transition: background-color var(--dur-short) var(--ease-out); }
-.nav.solid { background: var(--brand-navy); }
-.nav .container { display: flex; align-items: center; gap: var(--space-lg); min-height: var(--nav-height); }
-.brand { display: flex; align-items: center; gap: var(--space-sm); font: 700 var(--text-lg)/1 var(--font-display); text-decoration: none; white-space: nowrap; }
-.brand svg { flex: none; width: 36px; height: 36px; }
-.nav ul { display: flex; gap: var(--space-lg); margin-left: auto; font-size: var(--text-sm); }
-.nav ul a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; transition: color var(--dur-short) var(--ease-out); }
-.nav ul a:hover { color: var(--color-band-sun); text-decoration: underline; }
-
-/* hero */
-.hero { position: relative; display: grid; align-items: center; min-height: 100dvh; padding-block: calc(var(--nav-height) + var(--space-xl)) var(--space-3xl); overflow: clip; background: var(--color-night); color: var(--color-band-ink); }
-.hero-photo { position: absolute; inset: 0; margin: 0; }
-.hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 100% 30%; }
-.hero-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, color-mix(in oklab, var(--color-night) 86%, transparent) 0%, color-mix(in oklab, var(--color-night) 62%, transparent) 40%, transparent 68%); }
-.hero-copy { position: relative; z-index: var(--z-raised); display: grid; gap: var(--space-lg); justify-items: start; }
-.hero .lead { max-width: 26ch; color: var(--color-band-ink); font-size: var(--text-hero-lead); line-height: 1.3; }
-.hero-cta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm) var(--space-xl); margin-top: var(--space-xs); }
-
-/* seções */
-.block { padding-block: var(--section-gap); }
-.block--tight { padding-bottom: var(--section-gap-s); }
-.block--paper2 { padding-block: var(--section-gap-s); background: var(--color-paper-2); }
-.head { display: grid; gap: var(--space-md); margin-bottom: var(--space-2xl); }
-.head--split { grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: var(--space-md) var(--gap-columns); align-items: end; }
-
-/* tese */
-.statement { max-width: 18ch; font-size: var(--text-display); }
-.thesis .lead { margin-top: var(--space-xl); }
-.thesis .lead + .lead { margin-top: var(--space-md); }
-.ledger { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); grid-template-rows: auto repeat(5, auto); column-gap: var(--gap-columns); margin-top: var(--space-3xl); border-top: var(--rule-bar) solid var(--color-ink); }
-.ledger > div { display: grid; grid-row: span 6; grid-template-rows: subgrid; min-width: 0; }
-.ledger h3 { padding-block: var(--space-md); font: 700 var(--text-md)/1.3 var(--font-body); letter-spacing: 0; }
-.ledger ul { display: grid; grid-row: span 5; grid-template-rows: subgrid; }
-.ledger li { display: flex; align-items: center; padding-block: var(--space-md); border-top: var(--rule-hair) solid var(--color-rule); }
-.ledger > div:first-child li { color: var(--color-muted); }
-.ledger > div:last-child li { font: 700 var(--text-title)/1.2 var(--font-display); }
-
-/* camadas */
-.layers { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl) var(--gap-columns); align-items: center; }
-.venn { width: 100%; max-width: 500px; height: auto; margin-inline: auto; }
-.layer { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 5fr); gap: var(--space-xs) var(--gap-columns); padding-block: var(--space-lg); border-top: var(--rule-hair) solid var(--color-rule); }
-.layer:first-child { border-top: var(--rule-bar) solid var(--color-ink); }
-.layer .tag { font-weight: 700; margin-bottom: var(--space-2xs); }
-.layer p:last-child { color: var(--color-ink-2); }
-
-/* método */
-.on-band { background: var(--color-band); color: var(--color-band-ink); }
-.on-band .lead { color: var(--color-band-ink); }
-.on-band .small { color: var(--color-band-muted); }
-.phases { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 3fr) minmax(0, 2fr); gap: var(--space-xl) var(--gap-columns); }
-.phase { display: flex; flex-direction: column; gap: var(--space-md); min-width: 0; }
-.phase h3 { font-size: var(--text-display-s); }
-.stops { --stops: 3; display: grid; grid-template-columns: repeat(var(--stops), minmax(0, 1fr)); margin-top: var(--space-xs); border-top: var(--rule-hair) solid var(--color-band-rule); }
-.stops--two { --stops: 2; }
-.stops li { position: relative; padding: var(--space-md) var(--space-xs) 0 0; font: 700 var(--text-sm)/1.25 var(--font-body); }
-.stops li::before { content: ""; position: absolute; top: -6px; left: 0; width: 11px; height: 11px; border-radius: 50%; background: var(--color-band); box-shadow: inset 0 0 0 2px var(--color-gold); }
-.stops li.now::before { background: var(--color-band-sun); box-shadow: none; }
-.phase > p:last-child { color: var(--color-band-muted); max-width: 34ch; }
-.rules { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg) var(--gap-columns); margin-top: var(--space-2xl); padding-top: var(--space-lg); border-top: var(--rule-hair) solid var(--color-band-rule); }
-.rules p { font: 700 var(--text-title)/1.2 var(--font-display); }
-.rules small { display: block; margin-bottom: var(--space-xs); font: 700 var(--text-sm)/1.3 var(--font-body); color: var(--color-band-muted); }
-.aside { margin-top: var(--space-xl); max-width: 65ch; color: var(--color-band-muted); }
-
-/* índices */
-.quote { max-width: 26ch; font: 700 var(--text-2xl)/1.15 var(--font-display); }
-.two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2xl); }
-.well { padding: var(--space-xl); background: var(--color-paper-2); border: var(--rule-bar) solid var(--color-ink); outline: var(--rule-hair) solid var(--color-gold); outline-offset: -7px; box-shadow: var(--shadow-card); }
-.plain { padding-block: var(--space-xl); border-top: var(--rule-bar) solid var(--color-ink); }
-.list-title { margin-bottom: var(--space-sm); }
-.intro { color: var(--color-ink-2); }
-.ruled { margin-top: var(--space-sm); }
-.ruled li { padding-block: var(--space-sm); border-top: var(--rule-hair) solid var(--color-rule); }
-.ruled li:first-child { border-top: 0; }
-
-/* prateleira */
-.lens { display: flex; flex-direction: column; gap: var(--space-sm); min-width: 0; padding-top: var(--space-lg); border-top: var(--rule-bar) solid var(--color-ink); }
-.lens .tag { font-weight: 700; }
-.items { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-xs) var(--space-md); margin-top: var(--space-sm); }
-.items > li { padding-block: var(--space-xs); border-top: var(--rule-hair) solid var(--color-rule); font: 700 var(--text-lg)/1.2 var(--font-display); }
-.where { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--space-xs) var(--gap-columns); margin-top: var(--space-2xl); padding-top: var(--space-lg); border-top: var(--rule-hair) solid var(--color-rule); }
-.where p { max-width: 60ch; }
-.where b { font-weight: 700; }
-
-/* produtos */
-.prods { border-bottom: var(--rule-hair) solid var(--color-rule); }
-.prod { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--space-md) var(--gap-columns); padding-block: var(--space-xl); border-top: var(--rule-hair) solid var(--color-rule); }
-.prod:first-child { border-top: var(--rule-bar) solid var(--color-ink); }
-.prod ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-xs) var(--gap-columns); }
-
-/* para quem */
-.trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-xl) var(--gap-columns); }
-.trio > div { display: flex; flex-direction: column; gap: var(--space-sm); min-width: 0; padding-top: var(--space-lg); border-top: var(--rule-bar) solid var(--color-ink); }
-.trio h3 { font-size: var(--text-2xl); line-height: 1.1; }
-.trio p:last-child { color: var(--color-ink-2); }
-
-/* contratar */
-.hire-models { align-items: stretch; }
-.model { display: flex; flex-direction: column; gap: var(--space-md); padding: var(--space-xl); border: var(--rule-bar) solid var(--color-ink); }
-.model h3 { font-size: var(--text-3xl); }
-.model .ruled { margin-top: auto; }
-.model.feature { background: var(--brand-navy); border-color: var(--brand-navy); color: var(--color-band-ink); }
-.model.feature .ruled li { border-color: var(--color-band-rule); }
-.pool { margin-top: var(--space-2xl); }
-.pool ul { display: flex; flex-wrap: wrap; gap: var(--space-xs) var(--space-xl); margin-top: var(--space-xs); font: 700 var(--text-title)/1.2 var(--font-display); }
-
-/* fechamento */
-.final { position: relative; overflow: clip; padding-block: var(--section-gap-l); }
-.final .container { position: relative; display: grid; gap: var(--space-lg); justify-items: start; }
-.final h2 { max-width: 16ch; font-size: var(--text-display); }
-.final .lead { max-width: 46ch; }
-.sun { position: absolute; right: -160px; bottom: -200px; width: 420px; height: 420px; border-radius: 50%; background: var(--brand-peach); box-shadow: 0 0 0 46px var(--brand-terracotta), 0 0 0 92px var(--brand-magenta); pointer-events: none; }
-.contact { display: flex; flex-wrap: wrap; gap: var(--space-2xs) var(--space-xl); margin-top: var(--space-sm); }
-
-/* rodapé */
-footer { padding-block: var(--space-2xl); }
-footer .container { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--space-md) var(--gap-columns); align-items: center; }
-footer p { color: var(--color-muted); }
-
-@media (max-width: 75rem) { .nav ul { gap: var(--space-md); } }
-@media (max-width: 60rem) {
-  :root { --gutter: 24px; --section-gap-s: 80px; --section-gap: 96px; --section-gap-l: 120px; }
-  .nav ul { display: none; }
-  .nav .btn { margin-left: auto; }
-  .head--split, .layers, .phases, .rules, .two, .where, .prod, .trio, footer .container { grid-template-columns: minmax(0, 1fr); }
-  .hero { align-items: end; padding-bottom: var(--space-2xl); }
-  .hero-photo img { object-position: 82% 30%; }
-  .hero-photo::after { background: linear-gradient(0deg, color-mix(in oklab, var(--color-night) 90%, transparent) 0%, color-mix(in oklab, var(--color-night) 68%, transparent) 50%, transparent 82%); }
-}
-@media (max-width: 40rem) {
-  :root { --gutter: 16px; --section-gap-s: 56px; --section-gap: 72px; --section-gap-l: 96px; --gap-columns: 16px; }
-  .ledger { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; border-top: 0; }
-  .ledger > div, .ledger ul { display: block; }
-  .ledger > div { border-top: var(--rule-bar) solid var(--color-ink); }
-  .ledger > div + div { margin-top: var(--space-xl); }
-  .layer { grid-template-columns: minmax(0, 1fr); }
-  .stops, .stops--two { grid-template-columns: minmax(0, 1fr); margin-left: var(--space-2xs); border-top: 0; border-left: var(--rule-hair) solid var(--color-band-rule); }
-  .stops li { padding: var(--space-2xs) 0 var(--space-sm) var(--space-md); }
-  .stops li::before { top: var(--space-xs); left: -6px; }
-  .prod ul, .items { grid-template-columns: minmax(0, 1fr); }
-  .well, .model { padding: var(--space-lg); }
-  .well { box-shadow: none; }
-  .btn--small { padding: 0 var(--space-sm); font-size: var(--text-sm); }
-  .nav .container { gap: var(--space-sm); }
-  .nav .brand { gap: var(--space-xs); font-size: var(--text-md); }
-  .nav .btn--small { font: 700 var(--text-md)/1 var(--font-body); }
-  .sun { width: 220px; height: 220px; right: -120px; bottom: -130px; box-shadow: 0 0 0 26px var(--brand-terracotta), 0 0 0 52px var(--brand-magenta); }
-}
-@media (max-width: 24rem) {
-  .nav .brand { font-size: var(--text-xs); }
-  .nav .brand svg { width: 28px; height: 28px; }
-  .nav .btn--small { padding: 0 var(--space-xs); font: 700 var(--text-sm)/1 var(--font-body); }
-}
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
-}
-</style>
+<link rel="preload" href="fonts/geist-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script>document.documentElement.classList.replace("no-js","js")</script>
 </head>
 <body>
 <a class="skip" href="#main">Pular para o conteúdo</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="mark" viewBox="0 0 100 100">
-    <rect width="100" height="100" rx="22" fill="#124BCC"/>
-    <path d="M50 12 L68 50 L32 50 Z" fill="#fff"/>
-    <path d="M32 50 L68 50 L50 90 Z" fill="#D9456C"/>
-    <circle cx="50" cy="50" r="10.5" fill="#fff"/>
-    <circle cx="50" cy="50" r="6" fill="#124BCC"/>
-  </symbol>
+  <symbol id="mark" viewBox="0 0 100 100"><rect width="100" height="100" rx="22" fill="#124BCC"/><path d="M50 12 L68 50 L32 50 Z" fill="#fff"/><path d="M32 50 L68 50 L50 90 Z" fill="#D9456C"/><circle cx="50" cy="50" r="10.5" fill="#fff"/><circle cx="50" cy="50" r="6" fill="#124BCC"/></symbol>
+  <symbol id="arrow" viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 L21 21"/></symbol>
+  <symbol id="i-social" viewBox="0 0 24 24"><path d="M4 5.5 h16 v10 h-9 l-5 4 v-4 h-2 z"/><path d="M8 10.5 h8"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8 h14 l-1.2 12 H6.2 z"/><path d="M9 8 V6.5 a3 3 0 0 1 6 0 V8"/></symbol>
+  <symbol id="i-ai" viewBox="0 0 24 24"><path d="M12 3 L13.8 9.2 L20 11 L13.8 12.8 L12 19 L10.2 12.8 L4 11 L10.2 9.2 Z"/><path d="M19 17.5 l0.7 1.8 1.8 0.7 -1.8 0.7 -0.7 1.8 -0.7 -1.8 -1.8 -0.7 1.8 -0.7 z"/></symbol>
+  <symbol id="i-team" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19 c0.8-3.4 3-5 5.5-5 s4.7 1.6 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2 c2.4-0.4 4.3 1 5 3.8"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14 a4 4 0 0 0 5.7 0 l3-3 a4 4 0 0 0-5.7-5.7 l-1 1"/><path d="M14 10 a4 4 0 0 0-5.7 0 l-3 3 a4 4 0 0 0 5.7 5.7 l1-1"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><path d="M16.75 13.5 v6.5 M13.5 16.75 h6.5"/></symbol>
+  <symbol id="curl" viewBox="0 0 52 26"><path d="M50 20 C 36 24, 18 22, 6 8 M6 8 L7 17 M6 8 L15 9"/></symbol>
+  <symbol id="thru" viewBox="0 0 40 20"><path d="M2 10 C 12 4, 24 16, 34 10 M28 4 L35 10 L28 16"/></symbol>
 </svg>
 
-<nav class="nav solid" aria-label="Principal">
-  <div class="container">
-    <a class="brand" href="#topo"><svg aria-hidden="true"><use href="#mark"/></svg>Meridiem Inc.</a>
+<nav class="nav" aria-label="Principal">
+  <div class="wrap">
+    <a class="brand" href="/"><svg aria-hidden="true"><use href="#mark"/></svg>Meridiem Inc.</a>
     <ul>
-      <li><a href="#tese">A tese</a></li>
-      <li><a href="#metodo">Método</a></li>
-      <li><a href="#prateleira">Prateleira digital</a></li>
-      <li><a href="#produtos">Produtos</a></li>
-      <li><a href="#contratar">Como contratar</a></li>
+      <li><a href="#como-resolve">Como resolve</a></li>
+      <li><a href="#mapa">Prateleira digital</a></li>
+      <li><a href="#comecar">Como começar</a></li>
+      <li><a href="agencias/">Agências</a></li>
+      <li><a href="metodo/">Método</a></li>
     </ul>
-    <a class="btn btn--small" href="#diagnostico">Agende uma conversa</a>
+    <a class="btn btn--small" href="https://docs.google.com/forms/d/e/1FAIpQLSdtJdCg42nlijLU7KstXG8F1cCMGNYp1APBVaBCUGAXgpNaXQ/viewform" target="_blank" rel="noopener">Agende uma conversa<span class="arrow" aria-hidden="true"><svg width="14" height="14"><use href="#arrow"/></svg></span></a>
   </div>
 </nav>
 
 <header class="hero" id="topo">
-  <figure class="hero-photo"><img src="hero-1672.jpg" srcset="hero-900.jpg 900w, hero-1672.jpg 1672w" sizes="100vw" width="1672" height="941" fetchpriority="high" alt="Pontos de luz dispersos que se organizam em um caminho até a agulha de uma bússola, sobre fundo em degradê azul, rosa e pêssego"></figure>
-  <div class="container">
-    <div class="hero-copy">
-      <h1>Inteligência para decidir, com clareza.</h1>
-      <p class="lead">Growth Partner com foco em soluções de inteligência.</p>
-      <div class="hero-cta">
-        <a class="btn" href="#diagnostico">Agende uma conversa</a>
-        <a class="link-plain" href="#metodo">Ver o método</a>
+  <div class="wrap">
+    <div>
+      <span class="kicker rise"><i aria-hidden="true"></i>Growth Partner de inteligência para PMEs e agências</span>
+      <h1 class="rise" style="--delay:80ms">O dashboard melhora. O negócio, <span class="mark">não.<svg viewBox="0 0 200 30" preserveAspectRatio="none" aria-hidden="true"><path class="draw" style="--len:230;--dur:900ms;--delay:700ms" d="M4 20 C 50 8, 120 6, 196 14"/></svg></span></h1>
+      <p class="lead rise" style="--delay:160ms">A Meridiem mostra por que os números se movem e o que fazer primeiro, dentro do que a sua empresa consegue executar.</p>
+      <div class="ctas rise" style="--delay:240ms">
+        <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdtJdCg42nlijLU7KstXG8F1cCMGNYp1APBVaBCUGAXgpNaXQ/viewform" target="_blank" rel="noopener">Agende uma conversa<span class="arrow" aria-hidden="true"><svg width="16" height="16"><use href="#arrow"/></svg></span></a>
+        <a class="link" href="#comecar">Comece por um Radar de Mercado do seu setor <span aria-hidden="true">→</span></a>
       </div>
+    </div>
+
+    <div class="board rise" style="--delay:200ms" role="img" aria-label="Exemplo ilustrativo de painel: investimento, alcance, CPC e sessões melhoram, enquanto as vendas ficam estáveis. Uma anotação circula a linha de vendas com a pergunta: por quê?">
+      <div class="panel">
+        <div class="panel-head"><span class="label">Painel do trimestre</span><small>exemplo ilustrativo</small></div>
+        <div class="kpis" aria-hidden="true">
+          <div class="kpi"><span>Investimento</span><b>↑ subiu</b><svg viewBox="0 0 100 26" preserveAspectRatio="none"><path d="M2 22 L20 19 L38 17 L56 12 L74 9 L98 4"/></svg></div>
+          <div class="kpi"><span>Alcance</span><b>↑ subiu</b><svg viewBox="0 0 100 26" preserveAspectRatio="none"><path d="M2 21 L20 20 L38 15 L56 13 L74 8 L98 5"/></svg></div>
+          <div class="kpi"><span>CPC</span><b>↓ caiu</b><svg viewBox="0 0 100 26" preserveAspectRatio="none"><path d="M2 5 L20 8 L38 9 L56 14 L74 17 L98 21"/></svg></div>
+          <div class="kpi"><span>Sessões</span><b>↑ subiu</b><svg viewBox="0 0 100 26" preserveAspectRatio="none"><path d="M2 23 L20 18 L38 18 L56 11 L74 10 L98 4"/></svg></div>
+        </div>
+        <div class="chart" aria-hidden="true">
+          <svg viewBox="0 0 560 250">
+            <g stroke="#EAD9BC" stroke-width="1"><line x1="0" y1="40" x2="560" y2="40"/><line x1="0" y1="100" x2="560" y2="100"/><line x1="0" y1="160" x2="560" y2="160"/><line x1="0" y1="220" x2="560" y2="220"/></g>
+            <path class="draw" style="--len:640;--delay:500ms" d="M0 200 C 90 190, 150 170, 230 140 S 400 80, 560 46" fill="none" stroke="#8FA8E8" stroke-width="3" stroke-linecap="round"/>
+            <path class="draw" style="--len:640;--delay:650ms" d="M0 208 C 110 200, 180 182, 260 160 S 420 104, 560 76" fill="none" stroke="#B9C9F0" stroke-width="3" stroke-linecap="round"/>
+            <path class="draw" style="--len:620;--delay:800ms" d="M0 170 C 120 168, 220 168, 320 166 S 470 166, 560 165" fill="none" stroke="#12307D" stroke-width="5" stroke-linecap="round"/>
+            <ellipse class="draw" style="--len:330;--dur:900ms;--delay:1500ms" cx="482" cy="166" rx="66" ry="24" fill="none" stroke="#D9456C" stroke-width="2.6" stroke-linecap="round" transform="rotate(-4 482 166)"/>
+            <path class="draw" style="--len:140;--dur:600ms;--delay:2100ms" d="M300 222 C 330 214, 380 204, 424 190" fill="none" stroke="#D9456C" stroke-width="2.4" stroke-linecap="round"/>
+            <path class="draw" style="--len:30;--dur:300ms;--delay:2500ms" d="M413 186 L424 190 L417 199" fill="none" stroke="#D9456C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <text class="pop" style="--delay:2300ms" x="40" y="236" fill="#D9456C" font-family="Caveat, cursive" font-size="28" font-weight="700">vendas paradas. por quê?</text>
+          </svg>
+          <div class="legend"><span><i></i>Investimento</span><span><i style="background:#B9C9F0"></i>Sessões</span><span class="sales"><i></i>Vendas</span></div>
+        </div>
+      </div>
+      <p class="note pop" style="--delay:2700ms">A resposta nem sempre está na mídia.<small>Preço, estoque, atendimento, site</small></p>
     </div>
   </div>
 </header>
 
 <main id="main">
-<section class="block block--tight thesis" id="tese">
-  <div class="container">
-    <h2 class="statement">O marketing aprendeu a medir o consumidor melhor do que aprendeu a entendê-lo.</h2>
-    <p class="lead">Os números dizem que a pessoa comprou (ou não), eles não dizem por quê. Quando o dashboard melhora e o negócio não, investir mais em mídia nem sempre é a decisão certa.</p>
-    <p class="lead">A Meridiem recoloca comportamento dentro da conta: ajuda a entender por que os números se movem e o que fazer a partir disso.</p>
-    <div class="ledger">
+
+<section class="section" id="sintomas">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">02</span>
       <div>
-        <h3>O relatório pergunta</h3>
-        <ul><li>Qual campanha performou melhor</li><li>Qual canal deu mais retorno</li><li>Qual produto vendeu mais</li><li>Quanto caiu a conversão</li><li>Quanto subiu o custo por clique</li></ul>
+        <h2 class="rise">Você <span class="mark">reconhece<svg viewBox="0 0 200 30" preserveAspectRatio="none" aria-hidden="true"><path class="draw" style="--len:230;--dur:900ms;--delay:400ms" d="M4 18 C 60 10, 130 8, 196 16"/></svg></span> alguma dessas frases?</h2>
+        <p class="lead rise" style="--delay:100ms">A gente ouve todas elas em reunião. Cada uma tem uma causa, e quase nunca é a que aparece primeiro no relatório.</p>
       </div>
+    </div>
+    <div class="body">
+      <ul class="recog" aria-label="Frases que a gente ouve. Marque as que você já disse.">
+          <li class="rise" style="--delay:0ms"><button type="button" class="phrase" aria-pressed="false"><span class="tick"><svg viewBox="0 0 44 44" aria-hidden="true"><circle class="ring" cx="22" cy="22" r="17"/><path class="tickmark" d="M14 23 l6 6 l11 -13"/></svg></span><span class="txt">Investimos mais e a venda não acompanhou.</span><span class="who">Dono de PME</span></button></li>
+          <li class="rise" style="--delay:90ms"><button type="button" class="phrase" aria-pressed="false"><span class="tick"><svg viewBox="0 0 44 44" aria-hidden="true"><circle class="ring" cx="22" cy="22" r="17"/><path class="tickmark" d="M14 23 l6 6 l11 -13"/></svg></span><span class="txt">Tenho relatório, mas não tenho resposta para a diretoria.</span><span class="who">Gestor de mídia ou growth</span></button></li>
+          <li class="rise" style="--delay:180ms"><button type="button" class="phrase" aria-pressed="false"><span class="tick"><svg viewBox="0 0 44 44" aria-hidden="true"><circle class="ring" cx="22" cy="22" r="17"/><path class="tickmark" d="M14 23 l6 6 l11 -13"/></svg></span><span class="txt">Não sei onde colocar o dinheiro do próximo trimestre.</span><span class="who">Dono de PME</span></button></li>
+          <li class="rise" style="--delay:270ms"><button type="button" class="phrase" aria-pressed="false"><span class="tick"><svg viewBox="0 0 44 44" aria-hidden="true"><circle class="ring" cx="22" cy="22" r="17"/><path class="tickmark" d="M14 23 l6 6 l11 -13"/></svg></span><span class="txt">Cada fornecedor diz que o problema é a disciplina dele.</span><span class="who">Diretoria de marketing</span></button></li>
+      </ul>
+      <div class="recog-foot rise">
+        <p class="count" aria-live="polite" data-total="4">marque as que você já disse</p>
+        <a class="link" href="#causa">Todas têm causa <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint" id="causa">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">03</span>
       <div>
-        <h3>A Meridiem acrescenta</h3>
-        <ul><li>O que motivou o comportamento</li><li>Que barreira bloqueou a resposta</li><li>Que informação chegou tarde demais</li><li>Que mudança de mercado desviou a demanda</li><li>Se isso se repete ou depende de uma condição específica</li></ul>
+        <h2 class="rise">Os números mostram o que aconteceu. Não explicam por quê.</h2>
+        <p class="lead rise" style="--delay:100ms">Cada clique, busca, compra e desistência registra a decisão de uma pessoa. A Meridiem lê esses registros junto com o mercado e a história do seu negócio para chegar à causa, que às vezes está no preço, no estoque, no atendimento ou no site.</p>
+      </div>
+    </div>
+    <div class="body">
+      <div class="contrast">
+        <div class="ask ask--report rise">
+          <h3>O relatório pergunta</h3>
+          <ul><li>Qual campanha performou melhor</li><li>Qual canal deu mais retorno</li><li>Qual produto vendeu mais</li><li>Quanto caiu a conversão</li><li>Quanto subiu o custo por clique</li></ul>
+        </div>
+        <div class="between" aria-hidden="true"><svg viewBox="0 0 40 20"><use href="#thru"/></svg></div>
+        <div class="ask ask--meridiem rise" style="--delay:120ms">
+          <h3>A Meridiem acrescenta</h3>
+          <ul><li>O que motivou o comportamento</li><li>Que barreira bloqueou a resposta</li><li>Que informação chegou tarde demais</li><li>Que mudança de mercado desviou a demanda</li><li>Se isso se repete ou depende de uma condição específica</li></ul>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="block--paper2" id="camadas">
-  <div class="container">
-    <div class="head">
-      <h2>Mercado, negócio e comportamento</h2>
-      <p class="lead">A Meridiem Inc. conecta os três para transformar informação em decisões de crescimento. A inteligência nasce do cruzamento, nunca de uma camada isolada.</p>
+<section class="section" id="mapa">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">04</span>
+      <div>
+        <h2 class="rise">A sua empresa aparece onde o cliente procura? E <span class="mark">converte<svg viewBox="0 0 200 30" preserveAspectRatio="none" aria-hidden="true"><path class="draw" style="--len:230;--dur:900ms;--delay:400ms" d="M4 18 C 60 10, 130 8, 196 16"/></svg></span> quem a encontra?</h2>
+        <p class="lead rise" style="--delay:100ms">A prateleira digital é o lugar que a sua empresa ocupa onde as pessoas descobrem, comparam e decidem. Ela tem dois lados: ser encontrado e converter quem encontrou.</p>
+      </div>
     </div>
-    <div class="layers">
-      <img class="venn" src="camadas.webp" width="1004" height="887" loading="lazy" alt="Três círculos sobrepostos: Mercado, Negócio e Comportamento. No centro, Inteligência.">
-      <div class="layer-list">
-        <div class="layer"><h3>Mercado</h3><div><p class="tag">Como o setor funciona de verdade</p><p>Players, mudanças recentes, sazonalidade direta e indireta, indústrias marginais e onde a categoria dói hoje.</p></div></div>
-        <div class="layer"><h3>Negócio</h3><div><p class="tag">História, canais e restrições reais</p><p>O que funcionou, o que falhou, o que nunca foi testado e a capacidade instalada para executar.</p></div></div>
-        <div class="layer"><h3>Comportamento</h3><div><p class="tag">Inclui quem não comprou</p><p>Quem comparou e desistiu, abandonou o carrinho ou pesquisou e sumiu. A jornada não é uma linha reta: a pessoa descobre em um ambiente, valida em outro e volta atrás.</p></div></div>
+    <div class="body">
+      <div class="switch-row rise" style="--delay:150ms">
+        <div class="switch" role="tablist" aria-label="Lado da prateleira digital" data-side="0">
+          <span class="pill" aria-hidden="true"></span>
+          <button role="tab" aria-selected="true" aria-controls="shelf" id="t0">Ser encontrado</button>
+          <button role="tab" aria-selected="false" aria-controls="shelf" id="t1" tabindex="-1">Converter quem encontrou</button>
+        </div>
+        <span class="scribble" aria-hidden="true"><svg><use href="#curl"/></svg>troque o lado</span>
+      </div>
+      <div class="shelf" id="shelf" role="tabpanel" aria-labelledby="t0" aria-live="polite">
+        <article class="env rise"><span class="ico"><svg><use href="#i-search"/></svg></span><h3>Busca</h3><div class="q"><p>Você aparece quando alguém pesquisa a categoria, e não só o nome da sua marca?</p><p hidden>A página que recebe essa busca responde o que a pessoa procurava?</p></div><span class="tagline">Google, YouTube, busca interna</span></article>
+        <article class="env rise" style="--delay:90ms"><span class="ico"><svg><use href="#i-social"/></svg></span><h3>Social</h3><div class="q"><p>O seu produto entra na conversa antes de a pessoa saber que precisa dele?</p><p hidden>Quem chega pelo conteúdo encontra a mesma promessa na oferta?</p></div><span class="tagline">Instagram, TikTok, LinkedIn, creators</span></article>
+        <article class="env rise" style="--delay:180ms"><span class="ico"><svg><use href="#i-bag"/></svg></span><h3>Marketplace</h3><div class="q"><p>Quando alguém compara opções, a sua oferta está na lista?</p><p hidden>Preço, frete, avaliação e prazo sustentam a escolha na hora de comparar?</p></div><span class="tagline">Mercado Livre, Amazon, Shopee, apps</span></article>
+        <article class="env rise" style="--delay:270ms"><span class="ico"><svg><use href="#i-ai"/></svg></span><h3>IA</h3><div class="q"><p>Quando alguém pede uma recomendação a um assistente de IA, a sua marca é citada?</p><p hidden>A informação que a IA usa sobre você está correta e completa?</p></div><span class="tagline">ChatGPT, Gemini, Perplexity</span></article>
+      </div>
+      <div class="foot rise">
+        <p>Nenhum canal pertence a um lado só. O que define o lado é a intenção da ação, e a Meridiem lê os dois antes de recomendar onde investir.</p>
+        <a class="link" href="metodo/#prateleira">Ver as 14 dimensões no método <span aria-hidden="true">→</span></a>
       </div>
     </div>
   </div>
 </section>
 
-<section class="block on-band" id="metodo">
-  <div class="container">
-    <div class="head head--split">
-      <h2>Nenhuma recomendação nasce direto de um sinal</h2>
-      <p class="lead">São oito etapas, da informação à ação. O ciclo volta ao começo quando um novo sinal muda a leitura.</p>
+<section class="section section--tint" id="como-resolve">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">05</span>
+      <div>
+        <h2 class="rise">Da leitura à decisão, com o que cabe na sua empresa.</h2>
+        <p class="lead rise" style="--delay:100ms">Três movimentos, sempre nesta ordem. A disciplina vem depois do problema, e nenhuma recomendação sai sem medir o esforço de colocá-la em prática.</p>
+      </div>
     </div>
-    <div class="phases">
-      <div class="phase"><span class="small">Etapas 1 a 3</span><h3>Ler</h3><ol class="stops"><li>Informação</li><li>Leitura</li><li>Diagnóstico</li></ol><p>O que está acontecendo e quais as causas. Metas, dores e diagnósticos iniciais são hipóteses a validar.</p></div>
-      <div class="phase"><span class="small">Etapas 4 a 6</span><h3>Definir</h3><ol class="stops" start="4"><li>Oportunidades</li><li class="now">Índice de Viabilidade</li><li>Priorização</li></ol><p>O que faz sentido fazer primeiro.</p></div>
-      <div class="phase"><span class="small">Etapas 7 e 8</span><h3>Agir</h3><ol class="stops stops--two" start="7"><li>Decisão</li><li>Execução</li></ol><p>Por você, por fornecedores atuais ou por parceiros. A medição devolve o ciclo ao começo.</p></div>
-    </div>
-    <div class="rules">
-      <p><small>Regra 1</small>A disciplina segue o problema.</p>
-      <p><small>Regra 2</small>Recomendação sem viabilidade não vale nada.</p>
-      <p><small>Regra 3</small>A rota muda quando o sinal muda.</p>
-    </div>
-    <p class="aside">Método cria consistência, e experiência cria discernimento. A IA amplia a capacidade de processamento, e pessoas definem direção, critérios e decisão.</p>
-  </div>
-</section>
+    <div class="body">
+      <ol class="route">
+        <li class="step rise"><span class="dot" aria-hidden="true">01</span><h3>Ler</h3><p>O mercado, a história do seu negócio e o comportamento de quem compra e de quem desiste.</p><div class="chips"><span class="chip">Mercado</span><span class="chip">Negócio</span><span class="chip">Comportamento</span></div></li>
+        <li class="step rise" style="--delay:120ms"><span class="dot" aria-hidden="true">02</span><h3>Priorizar</h3><p>Cada oportunidade passa pelo Índice de Viabilidade: esforço de execução contra a capacidade real da empresa.</p><div class="chips"><span class="chip">Orçamento</span><span class="chip">Equipe</span><span class="chip">Dados</span><span class="chip">Prazo</span></div></li>
+        <li class="step rise" style="--delay:240ms"><span class="dot" aria-hidden="true">03</span><h3>Decidir</h3><p>Um mapa de soluções em ordem de prioridade, com o detalhe tático de como colocar cada uma em funcionamento.</p><div class="chips"><span class="chip">Ganhos rápidos</span><span class="chip">Projetos estruturantes</span></div></li>
+      </ol>
 
-<section class="block" id="indice">
-  <div class="container">
-    <div class="head head--split">
-      <h2>Oportunidade não é prioridade</h2>
-      <p class="quote">“Capacidade demonstrada pesa mais do que capacidade declarada.”</p>
-    </div>
-    <div class="two">
-      <div class="well"><h3 class="list-title">Índice de Viabilidade</h3><p class="intro">Ordena o que fazer primeiro e o que construir para os próximos ciclos.</p><ul class="ruled">
-        <li>Mede a maturidade instalada: orçamento, equipe, tecnologia, dados, prazo, parceiros, liderança e mensuração</li>
-        <li>Cruza esse levantamento com cada solução: esforço de execução × viabilidade</li>
-        <li>Começa por ganhos rápidos com o que já existe</li>
-        <li>Termina nos projetos estruturantes, com caminho construído</li></ul></div>
-      <div class="plain"><h3 class="list-title">Índice de Esforço</h3><p class="intro">Mede a dificuldade de vender cada produto.</p><ul class="ruled">
-        <li>Cruza demanda de mercado com histórico de venda</li>
-        <li>Separa o que vende por demanda orgânica do que só anda com mídia</li>
-        <li>Entra como camada extra sobre a curva ABC</li>
-        <li>Mostra o potencial de cada item se vender sozinho</li></ul></div>
-    </div>
-  </div>
-</section>
-
-<section class="block--paper2" id="prateleira">
-  <div class="container">
-    <div class="head">
-      <h2>Onde está a sua empresa na prateleira digital?</h2>
-      <p class="lead">Prateleira digital é a posição que a sua empresa ocupa no ambiente digital para vender, dentro ou fora do varejo. É a entrega máxima da Meridiem, e duas lentes decidem essa posição.</p>
-    </div>
-    <div class="two">
-      <div class="lens"><h3>Digital Discoverability</h3><p class="tag">Define se você está nela</p><p class="intro">Onde você precisa estar, e o quanto está preparado para ser descoberto ali.</p>
-        <ul class="items"><li>Presença</li><li>Cobertura</li><li>Encontrabilidade</li><li>Posicionamento</li><li>Estrutura</li></ul></div>
-      <div class="lens"><h3>Digital Activation</h3><p class="tag">Define como você compete</p><p class="intro">Como agir nesses lugares gerando o resultado desejado.</p>
-        <ul class="items"><li>Visibilidade</li><li>Atenção</li><li>Compreensão</li><li>Relevância</li><li>Experiência</li><li>Interação</li><li>Desejo</li><li>Conversão</li><li>Crescimento</li></ul></div>
-    </div>
-    <div class="where"><h3>Onde ela existe</h3><p><b>Busca, social, marketplace, IA:</b> onde alguém descobre, pesquisa, compara, recebe recomendação, avalia reputação, converte ou volta. Nenhum canal pertence a uma lente só. O mesmo Google resolve problemas diferentes conforme a intenção da ação.</p></div>
-  </div>
-</section>
-
-<section class="block" id="produtos">
-  <div class="container">
-    <div class="head">
-      <h2>O que o método vira na prática</h2>
-      <p class="lead">Produtos de inteligência: entregas concretas para ler o mercado, ler a demanda e decidir o que fazer primeiro.</p>
-    </div>
-    <div class="prods">
-      <div class="prod"><h3>Leitura de mercado</h3><ul><li>Brief de Inteligência, janela de 30 dias</li><li>Mapa de Tendências</li><li>Indústrias Marginais</li><li>Cases e Insights</li><li>Onde Dói</li></ul></div>
-      <div class="prod"><h3>Leitura de demanda</h3><ul><li>Demanda de Produto</li><li>Sazonalidade Direta e Indireta</li><li>Mapa de Buscas</li><li>Jornada de Descoberta, passiva e ativa</li><li>Índice de Esforço</li></ul></div>
-      <div class="prod"><h3>Decisão</h3><ul><li>Digital Discoverability e Activation</li><li>Prateleira Digital</li><li>Plano de Ação Priorizado</li></ul></div>
-    </div>
-    <p class="note">Os produtos materializam o método e não definem a empresa. O portfólio segue em construção.</p>
-  </div>
-</section>
-
-<section class="block" id="para-quem">
-  <div class="container">
-    <div class="head head--split">
-      <h2>Quem decide, quem executa, quem distribui</h2>
-      <p class="lead">Dados sobram, e clareza falta. Todo clique é uma pessoa real do outro lado da tela. Do outro lado da mesa, estão três perfis.</p>
-    </div>
-    <div class="trio">
-      <div><h3>Dono ou C-level de PME</h3><p class="small">Varejo, e-commerce, tech, educação, entretenimento</p><p>Decide o orçamento. Sente a operação fragmentada na pele e quer resultado no P&amp;L, não mais um relatório de mídia.</p></div>
-      <div><h3>Gestor de mídia ou growth</h3><p class="small">Time interno de marketing e performance</p><p>Executa no dia a dia. Precisa de diagnóstico rápido e alavancas priorizadas, não de mais um dashboard para olhar.</p></div>
-      <div><h3>Agência independente</h3><p class="small">Parceiro de distribuição, em white label ou com a marca Meridiem</p><p>Busca uma camada de inteligência para competir com as grandes sem inchar o time nem perder a relação com o cliente.</p></div>
+      <div class="deliver">
+        <div class="rise">
+          <h3>O que você recebe é uma decisão, não um relatório.</h3>
+          <p>O mapa começa pelo que dá resultado com o que a empresa já tem e termina nos projetos que pedem mais estrutura, com o caminho construído.</p>
+          <a class="link" href="metodo/">Ver o método completo <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="solmap rise" style="--delay:120ms" role="img" aria-label="Exemplo ilustrativo de mapa de soluções com quatro soluções, cada uma com esforço, viabilidade e prioridade: duas para agora, uma para o próximo ciclo e uma estruturante.">
+          <span class="scribble" aria-hidden="true">o que cabe agora vem primeiro<svg><use href="#thru"/></svg></span>
+          <div class="panel-head"><span class="label">Mapa de soluções</span><small>exemplo ilustrativo</small></div>
+          <div aria-hidden="true">
+            <div class="sol sol--head"><span>Solução</span><span>Esforço</span><span>Viabilidade</span><span>Prioridade</span></div>
+            <div class="sol"><span>Página da categoria responde à busca sem marca</span><span class="bar"><i style="width:30%"></i></span><span class="bar bar--v"><i style="width:88%"></i></span><span class="tag tag--now">Agora</span></div>
+            <div class="sol"><span>Frete e prazo iguais em todos os canais</span><span class="bar"><i style="width:38%"></i></span><span class="bar bar--v"><i style="width:80%"></i></span><span class="tag tag--now">Agora</span></div>
+            <div class="sol"><span>Régua de CRM para quem comparou e não comprou</span><span class="bar"><i style="width:58%"></i></span><span class="bar bar--v"><i style="width:62%"></i></span><span class="tag tag--next">Próximo ciclo</span></div>
+            <div class="sol"><span>Presença nos marketplaces da categoria</span><span class="bar"><i style="width:84%"></i></span><span class="bar bar--v"><i style="width:44%"></i></span><span class="tag tag--build">Estruturante</span></div>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="block--paper2" id="contratar">
-  <div class="container">
-    <div class="head">
-      <h2>Projeto ou Parceria Contínua</h2>
-      <p class="lead">Nos dois formatos, você recebe um mapa de soluções priorizado pelo Índice de Viabilidade e o detalhe tático de como implementar cada solução.</p>
+<section class="section section--peach" id="experiencia">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">06</span>
+      <div>
+        <h2 class="rise">Método cria consistência. Experiência cria <span class="mark">discernimento.<svg viewBox="0 0 200 30" preserveAspectRatio="none" aria-hidden="true"><path class="draw" style="--len:230;--dur:900ms;--delay:400ms" d="M4 18 C 60 10, 130 8, 196 16"/></svg></span></h2>
+        <p class="lead rise" style="--delay:100ms">Duas décadas de ciclos do marketing (busca, social, programática, marketplace, IA) mudam a leitura dos mesmos números. É isso que a experiência faz pelo seu resultado.</p>
+      </div>
     </div>
-    <div class="two hire-models">
-      <div class="model"><h3>Projeto</h3><p>Começo, meio e fim. A Meridiem analisa, propõe as soluções e entrega o mapa. Você executa.</p>
-        <ul class="ruled"><li>Valor de entrada maior</li><li>Custo total menor no médio e longo prazo</li></ul></div>
-      <div class="model feature"><h3>Parceria Contínua</h3><p>A relação se estende. A Meridiem acompanha a execução pelo prazo combinado, ajuda a desenvolver a sua equipe e a buscar fornecedores, ou a conversar com os que você já tem.</p>
-        <ul class="ruled"><li>Custo diluído ao longo do contrato</li><li>Acompanhamento da implementação</li></ul></div>
+    <div class="body">
+      <div class="pairs">
+        <div class="pair rise"><p class="without">Um pico de venda vira tendência.</p><svg aria-hidden="true"><use href="#thru"/></svg><p class="with">O pico é reconhecido como exceção antes de virar meta.</p></div>
+        <div class="pair rise"><p class="without">O dado da plataforma vira verdade.</p><svg aria-hidden="true"><use href="#thru"/></svg><p class="with">O limite do dado aparece, porque cada plataforma puxa a atribuição para si.</p></div>
+        <div class="pair rise"><p class="without">Toda queda vira problema de mídia.</p><svg aria-hidden="true"><use href="#thru"/></svg><p class="with">A causa aparece onde está, no preço, no estoque ou no atendimento.</p></div>
+        <div class="pair rise"><p class="without">A novidade vira prioridade.</p><svg aria-hidden="true"><use href="#thru"/></svg><p class="with">O que é novo se separa do que é repetição de um ciclo anterior.</p></div>
+        <div class="pair rise"><p class="without">A recomendação ignora a operação.</p><svg aria-hidden="true"><use href="#thru"/></svg><p class="with">A recomendação cabe no que a sua empresa executa hoje.</p></div>
+      </div>
+      <p class="signature rise"><span><b>Gustavo Abreu</b> · mídia, dados e CRM</span><span><b>Jorge Perez</b> · operações e relacionamento</span></p>
     </div>
-    <div class="pool"><p class="small">Pool de parceiros, nos dois modelos</p><ul><li>Mídia</li><li>CRM</li><li>SEO</li><li>Dados</li><li>Criação</li><li>Desenvolvimento</li><li>Social</li></ul></div>
+  </div>
+</section>
+
+<section class="section section--navy" id="diferente">
+  <div class="wrap">
+    <div class="diff">
+      <div class="sec-head"><span class="sec-num">07</span><div>
+        <h2 class="rise">Não executar é uma escolha.</h2>
+        <p class="lead rise" style="--delay:100ms">Quem ganha na execução tende a enxergar todo problema pela lente da própria disciplina. A Meridiem separa inteligência de execução para recomendar o que responde melhor ao problema, inclusive quando ele está fora do marketing.</p>
+      </div></div>
+      <div>
+        <div class="paths">
+          <div class="path rise"><span class="ico"><svg><use href="#i-team"/></svg></span><div><h3>Seu time</h3><p>Executa com as recomendações e o detalhe tático da Meridiem.</p></div></div>
+          <div class="path rise" style="--delay:90ms"><span class="ico"><svg><use href="#i-link"/></svg></span><div><h3>Seus fornecedores</h3><p>Seguem executando, com o suporte estratégico da Meridiem e um diagnóstico claro.</p></div></div>
+          <div class="path rise" style="--delay:180ms"><span class="ico"><svg><use href="#i-grid"/></svg></span><div><h3>Parceiros da Meridiem</h3><p>Entram quando a recomendação pede uma competência que você ainda não tem.</p></div></div>
+        </div>
+        <div class="pool rise"><span class="label">Parceiros de execução</span><ul><li>Mídia</li><li>CRM</li><li>SEO</li><li>Dados</li><li>Criação</li><li>Desenvolvimento web</li><li>Redes sociais</li></ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="comecar">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">08</span>
+      <div>
+        <h2 class="rise">Comece por um Radar de Mercado do seu <span class="mark">setor.<svg viewBox="0 0 200 30" preserveAspectRatio="none" aria-hidden="true"><path class="draw" style="--len:230;--dur:900ms;--delay:400ms" d="M4 18 C 60 10, 130 8, 196 16"/></svg></span></h2>
+        <p class="lead rise" style="--delay:100ms">Antes de um projeto maior, você avalia o trabalho da Meridiem numa entrega curta e de escopo fechado.</p>
+      </div>
+    </div>
+    <div class="body">
+      <div class="brief rise">
+        <span class="scribble" aria-hidden="true">o primeiro passo</span>
+        <div>
+          <h3>Radar de Mercado</h3>
+          <p class="sub">A leitura do seu setor cruzada com o problema que você trouxe</p>
+          <ul class="check">
+            <li>O que mudou no seu setor nos últimos 30 dias</li>
+            <li>Os sinais que afetam a sua empresa</li>
+            <li>Hipóteses sobre o problema e caminhos iniciais</li>
+            <li>O que verificar com os seus dados numa etapa seguinte</li>
+          </ul>
+        </div>
+        <div class="facts">
+          <div class="fact"><b>30</b><span>dias de leitura do setor</span></div>
+          <div class="fact"><b>Zero</b><span>acesso aos seus dados internos</span></div>
+          <div class="fact"><b>1</b><span>reunião de apresentação</span></div>
+        </div>
+        <div class="ctas">
+          <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdtJdCg42nlijLU7KstXG8F1cCMGNYp1APBVaBCUGAXgpNaXQ/viewform" target="_blank" rel="noopener">Peça o seu Radar de Mercado<span class="arrow" aria-hidden="true"><svg width="16" height="16"><use href="#arrow"/></svg></span></a>
+          <span class="sub">Se você seguir com a Meridiem, o valor do Radar de Mercado abate do próximo formato.</span>
+        </div>
+      </div>
+
+      <ol class="timeline">
+        <li class="tl rise"><span class="n">1</span><h3>Radar de Mercado</h3><p>A entrada, com escopo fechado.</p></li>
+        <li class="tl rise" style="--delay:90ms"><span class="n">2</span><h3>Projeto</h3><p>Começo, meio e fim. A Meridiem analisa, propõe e entrega o mapa priorizado. Você executa.</p></li>
+        <li class="tl rise" style="--delay:180ms"><span class="n">3</span><h3>Parceria Contínua</h3><p>A Meridiem acompanha a execução pelo prazo combinado e ajuda a escolher ou orientar fornecedores.</p></li>
+      </ol>
+
+      <div class="cases">
+        <h3 class="rise">Qual é o seu caso?</h3>
+        <div class="case-grid">
+          <a class="case rise" href="https://docs.google.com/forms/d/e/1FAIpQLSdtJdCg42nlijLU7KstXG8F1cCMGNYp1APBVaBCUGAXgpNaXQ/viewform" target="_blank" rel="noopener"><span class="label">Dono ou C-level de PME</span><blockquote>“Gasto mais e não vendo mais.”</blockquote><p>Você recebe onde está o problema e o que fazer primeiro com a verba e o time atuais.</p><span class="go">Peça o Radar de Mercado do seu setor <span aria-hidden="true">→</span></span></a>
+          <a class="case rise" style="--delay:90ms" href="https://docs.google.com/forms/d/e/1FAIpQLSdtJdCg42nlijLU7KstXG8F1cCMGNYp1APBVaBCUGAXgpNaXQ/viewform" target="_blank" rel="noopener"><span class="label">Gestor de mídia ou growth</span><blockquote>“Tenho relatório, não tenho resposta.”</blockquote><p>Você recebe uma leitura que explica os números e sustenta a sua recomendação na diretoria.</p><span class="go">Leve o Radar de Mercado para a diretoria <span aria-hidden="true">→</span></span></a>
+          <a class="case rise" style="--delay:180ms" href="agencias/"><span class="label">Agência independente</span><blockquote>“O cliente pede estratégia.”</blockquote><p>Uma camada de inteligência atrás do trabalho da sua agência, em white label ou com a marca Meridiem.</p><span class="go">Ver como funciona para agências <span aria-hidden="true">→</span></span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint" id="perguntas">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">09</span>
+      <div><h2 class="rise">Perguntas que a gente ouve.</h2></div>
+    </div>
+    <div class="body">
+      <div class="faq">
+        <div class="qa rise"><h3>Já tenho agência. Por que a Meridiem?</h3><p>A Meridiem não substitui a agência. Ela segue executando, e a Meridiem define problema, prioridade e critério de sucesso. A agência passa a trabalhar a partir de um diagnóstico claro.</p></div>
+        <div class="qa rise"><h3>Vocês não executam?</h3><p>Não, por escolha. A Meridiem responde pela qualidade da decisão e acompanha a execução na Parceria Contínua, com o seu time, os seus fornecedores ou parceiros.</p></div>
+        <div class="qa rise"><h3>Já tenho dashboard.</h3><p>O dashboard mostra o que aconteceu. A pergunta é por que aconteceu e o que fazer primeiro. Os seus dados são o ponto de partida do trabalho.</p></div>
+        <div class="qa rise"><h3>Consultoria entrega relatório que vai para a gaveta.</h3><p>Por isso a Meridiem mede o que a sua empresa consegue executar antes de recomendar. Você recebe um mapa em ordem de prioridade, com o detalhe tático de cada solução.</p></div>
+        <div class="qa rise"><h3>A empresa é nova. Cadê os cases?</h3><p>A experiência dos sócios soma mais de vinte anos em mídia, dados e CRM. E a primeira etapa é curta e de escopo fechado: você avalia o trabalho antes de assumir um projeto maior.</p></div>
+        <div class="qa rise"><h3>Não tenho verba agora.</h3><p>O Radar de Mercado existe para isso: mostrar onde o dinheiro que você já gasta rende menos, antes do próximo ciclo de orçamento.</p></div>
+        <div class="qa rise"><h3>IA não faz isso?</h3><p>A Meridiem usa IA o tempo todo para levantar e processar dados. A IA não sabe o que a sua empresa já tentou, o que o seu time consegue executar e qual problema vale atacar primeiro. Essa parte é julgamento.</p></div>
+        <div class="qa rise"><h3>Preciso de resultado rápido.</h3><p>O Índice de Viabilidade começa pelos ganhos rápidos com o que você já tem. Os projetos estruturantes entram depois, com o caminho construído.</p></div>
+      </div>
+    </div>
   </div>
 </section>
 </main>
 
-<section class="final on-band" id="diagnostico">
+<section class="final" id="contato">
   <div class="sun" aria-hidden="true"></div>
-  <div class="container">
-    <h2>Melhorar a decisão antes de melhorar o indicador.</h2>
-    <p class="lead">Comece por uma conversa. A gente cruza mercado, negócio e comportamento, aplica o Índice de Viabilidade e mostra por onde começar.</p>
-    <a class="btn" href="mailto:comercial@meridieminc.com.br">Fale Conosco</a>
-    <div class="contact small"><span>meridieminc.com.br</span><span>São Paulo, SP</span></div>
+  <div class="wrap">
+    <h2 class="rise">Melhorar a decisão antes de melhorar o indicador.</h2>
+    <p class="lead rise" style="--delay:100ms">Conte o seu caso em três minutos. Um sócio da Meridiem marca a conversa e chega com uma leitura do seu setor.</p>
+    <div class="ctas rise" style="--delay:200ms"><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdtJdCg42nlijLU7KstXG8F1cCMGNYp1APBVaBCUGAXgpNaXQ/viewform" target="_blank" rel="noopener">Agende uma conversa<span class="arrow" aria-hidden="true"><svg width="16" height="16"><use href="#arrow"/></svg></span></a></div>
+    <p class="alt rise" style="--delay:260ms">Ou escreva para <a href="mailto:comercial@meridieminc.com.br">comercial@meridieminc.com.br</a></p>
   </div>
 </section>
 
 <footer>
-  <div class="container">
-    <a class="brand" href="#topo"><svg aria-hidden="true"><use href="#mark"/></svg>Meridiem Inc.</a>
-    <p>Growth Partner. Inteligência para decidir, com clareza.</p>
+  <div class="wrap">
+    <a class="brand" href="/"><svg aria-hidden="true"><use href="#mark"/></svg>Meridiem Inc.</a>
+    <nav aria-label="Rodapé"><ul><li><a href="/">Início</a></li><li><a href="agencias/">Agências</a></li><li><a href="metodo/">Método</a></li><li><a href="mailto:comercial@meridieminc.com.br">Contato</a></li></ul></nav>
+    <p>Growth Partner com foco em soluções de inteligência. Inteligência para decidir, com clareza. São Paulo, SP.</p>
   </div>
 </footer>
-<script>
-(function(){var n=document.querySelector('.nav');function u(){n.classList.toggle('solid',window.scrollY>8)}u();window.addEventListener('scroll',u,{passive:true})})();
-</script>
+<script src="assets/site.js" defer></script>
 </body>
 </html>
