@@ -1,3 +1,5 @@
 # Estudos de cliente: publicados, porem fora dos buscadores.
 /ojas-sanctuary/*
   X-Robots-Tag: noindex, nofollow
+/estudos/*
+  X-Robots-Tag: noindex, nofollow
