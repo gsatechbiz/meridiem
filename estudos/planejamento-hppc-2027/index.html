@@ -1,0 +1,2326 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Planejamento 2027 em HPPC no Brasil | Meridiem Inc.</title>
+  <meta name="description" content="Leitura de mercado, comportamento e sazonalidade de Produtos de Beleza, Perfumaria e Cosméticos (HPPC) no Brasil para decidir metas, verba e canais em 2027.">
+  <meta name="theme-color" content="#12307D">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://meridieminc.com.br/estudos/planejamento-hppc-2027/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Meridiem Inc.">
+  <meta property="og:url" content="https://meridieminc.com.br/estudos/planejamento-hppc-2027/">
+  <meta property="og:title" content="Planejamento 2027 no mercado de Beleza, Perfumaria e Cosméticos no Brasil">
+  <meta property="og:description" content="Leitura de mercado, comportamento e sazonalidade de Produtos de Beleza, Perfumaria e Cosméticos (HPPC) no Brasil para decidir metas, verba e canais em 2027.">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary">
+  <style>
+    :root {
+      /* Tokens de marca Meridiem Inc. */
+      --brand-navy: #12307D;
+      --brand-blue: #124BCC;
+      --brand-magenta: #D9456C;
+      --brand-terracotta: #D19977;
+      --brand-peach: #FFDEA6;
+      --brand-paper: #FFF3DE;
+      --brand-paper-2: #FFF9EE;
+      --brand-surface-alt: #F4F6FA;
+      --brand-ink-2: #223C82;
+      --brand-muted: #415385;
+      --brand-rule: #EBCFA4;
+      --brand-rule-cool: #D7DFEE;
+      --brand-accent: #C63A60;
+      --brand-accent-ink: #FFF9EE;
+      --brand-night: #01135A;
+      --brand-band-ink: #FFF3DE;
+      --brand-band-muted: #D5DCF3;
+      --brand-band-rule: #4A5F9E;
+
+      /* Papéis semânticos */
+      --color-bg: var(--brand-paper);
+      --color-surface: var(--brand-paper-2);
+      --color-surface-alt: var(--brand-surface-alt);
+      --color-ink: var(--brand-navy);
+      --color-ink-2: var(--brand-ink-2);
+      --color-muted: var(--brand-muted);
+      --color-rule: var(--brand-rule);
+      --color-accent: var(--brand-accent);
+      --color-accent-ink: var(--brand-accent-ink);
+      --color-band-bg: var(--brand-navy);
+      --color-band-ink: var(--brand-band-ink);
+      --color-band-muted: var(--brand-band-muted);
+      --color-band-rule: var(--brand-band-rule);
+
+      /* Tipografia: exatamente 2 famílias */
+      --font-display: Arial, Arimo, "Liberation Sans", Helvetica, sans-serif;
+      --font-body: Calibri, Carlito, "Segoe UI", sans-serif;
+
+      /* Escala tipográfica contida */
+      --size-hero: clamp(2.35rem, 4.4vw + 0.75rem, 4.15rem);
+      --size-section: clamp(1.75rem, 2.2vw + 0.85rem, 2.75rem);
+      --size-body: 1.125rem;
+      --size-sm: 0.9375rem;
+
+      /* Ritmo e layout */
+      --container: 1360px;
+      --gutter: clamp(1rem, 4vw, 4rem);
+      --nav-height: 72px;
+      --radius-none: 0px;
+      --radius-pill: 999px;
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--nav-height) + 24px);
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      font-size: var(--size-body);
+      line-height: 1.55;
+      color: var(--color-ink);
+      background-color: var(--color-bg);
+      font-variant-numeric: tabular-nums;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img, svg {
+      display: block;
+      max-width: 100%;
+    }
+
+    .skip-link {
+      position: absolute;
+      inset-block-start: -100px;
+      inset-inline-start: 16px;
+      z-index: 1000;
+      padding: 12px 20px;
+      background: var(--color-accent);
+      color: var(--color-accent-ink);
+      font-family: var(--font-display);
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: var(--radius-pill);
+    }
+
+    .skip-link:focus {
+      inset-block-start: 12px;
+      outline: 2px solid var(--brand-peach);
+      outline-offset: 2px;
+    }
+
+    .wrap {
+      width: min(100%, var(--container));
+      margin-inline: auto;
+      padding-inline: var(--gutter);
+    }
+
+    /* Navegação fixa superior */
+    .nav {
+      position: fixed;
+      inset-block-start: 0;
+      inset-inline: 0;
+      height: var(--nav-height);
+      z-index: 200;
+      display: flex;
+      align-items: center;
+      background-color: transparent;
+      border-block-end: 1px solid transparent;
+      transition: background-color 180ms var(--ease-out), border-color 180ms var(--ease-out);
+    }
+
+    .nav.solid {
+      background-color: var(--brand-navy);
+      border-block-end-color: var(--brand-band-rule);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--color-band-ink);
+      text-decoration: none;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.25rem;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .brand svg {
+      width: 32px;
+      height: 32px;
+      flex-shrink: 0;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links a {
+      color: var(--color-band-muted);
+      text-decoration: none;
+      font-family: var(--font-body);
+      font-size: var(--size-sm);
+      font-weight: 700;
+      padding-block: 6px;
+      border-block-end: 2px solid transparent;
+      transition: color 180ms var(--ease-out), border-color 180ms var(--ease-out);
+      white-space: nowrap;
+    }
+
+    .nav-links a:hover,
+    .nav-links a[aria-current="true"] {
+      color: var(--color-band-ink);
+      border-block-end-color: var(--brand-peach);
+    }
+
+    .nav-links a:focus-visible,
+    .brand:focus-visible,
+    .btn:focus-visible,
+    summary:focus-visible,
+    [role="tab"]:focus-visible {
+      outline: 2px solid var(--color-accent);
+      outline-offset: 2px;
+    }
+
+    .nav .btn:focus-visible,
+    .band-dark a:focus-visible,
+    .band-dark button:focus-visible,
+    .band-dark [role="tab"]:focus-visible {
+      outline: 2px solid var(--brand-peach);
+      outline-offset: 2px;
+    }
+
+    /* Botão primário em pílula */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      height: 52px;
+      padding: 0 32px;
+      border: 0;
+      border-radius: var(--radius-pill);
+      background-color: var(--color-accent);
+      color: var(--color-accent-ink);
+      font-family: var(--font-display);
+      font-size: 1.0625rem;
+      font-weight: 700;
+      line-height: 1;
+      text-decoration: none;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 180ms var(--ease-out), color 180ms var(--ease-out), transform 120ms var(--ease-out);
+    }
+
+    .btn:hover {
+      background-color: var(--brand-navy);
+      color: var(--color-band-ink);
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn--nav {
+      height: 44px;
+      padding: 0 22px;
+      font-size: var(--size-sm);
+    }
+
+    .nav .btn:hover,
+    .band-dark .btn:hover {
+      background-color: var(--brand-peach);
+      color: var(--brand-navy);
+    }
+
+    /* Tipografia geral */
+    h1, h2, h3 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      margin: 0;
+    }
+
+    h1 {
+      font-size: var(--size-hero);
+      line-height: 1.04;
+      max-width: 24ch;
+    }
+
+    h2 {
+      font-size: var(--size-section);
+      line-height: 1.08;
+      max-width: 26ch;
+    }
+
+    h3 {
+      font-size: var(--size-body);
+      line-height: 1.3;
+    }
+
+    p {
+      margin: 0;
+      max-width: 65ch;
+    }
+
+    p + p {
+      margin-block-start: 16px;
+    }
+
+    /* Faixas de seção */
+    .band-dark {
+      background-color: var(--color-band-bg);
+      color: var(--color-band-ink);
+    }
+
+    .band-paper {
+      background-color: var(--brand-paper);
+      color: var(--color-ink);
+    }
+
+    .band-paper-2 {
+      background-color: var(--brand-paper-2);
+      color: var(--color-ink);
+      border-block: 1px solid var(--brand-rule);
+    }
+
+    .band-alt {
+      background-color: var(--brand-surface-alt);
+      color: var(--color-ink);
+      border-block: 1px solid var(--brand-rule-cool);
+    }
+
+    section.section {
+      padding-block: clamp(64px, 8vw, 112px);
+    }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+      gap: 24px 48px;
+      align-items: end;
+      padding-block-end: 36px;
+      border-block-end: 2px solid var(--brand-navy);
+      margin-block-end: 40px;
+    }
+
+    .band-dark .section-head {
+      border-block-end-color: var(--brand-band-rule);
+    }
+
+    .section-intro {
+      color: var(--color-ink-2);
+    }
+
+    .band-dark .section-intro {
+      color: var(--color-band-muted);
+    }
+
+    /* Abertura (Hero analítico sangrando até y = 0) */
+    .hero {
+      background-color: var(--brand-navy);
+      color: var(--color-band-ink);
+      padding-block-start: calc(var(--nav-height) + 40px);
+      padding-block-end: 56px;
+      border-block-end: 1px solid var(--brand-band-rule);
+    }
+
+    .hero-top {
+      max-width: 960px;
+      margin-block-end: 36px;
+    }
+
+    .hero-copy {
+      margin-block-start: 18px;
+      color: var(--color-band-muted);
+      max-width: 58ch;
+    }
+
+    .hero-meta {
+      margin-block-start: 12px;
+      font-size: var(--size-sm);
+      color: var(--brand-peach);
+      font-weight: 700;
+    }
+
+    /* Palco interativo do gráfico principal */
+    .stage {
+      background-color: var(--brand-night);
+      border: 1px solid var(--brand-band-rule);
+      padding: 24px;
+    }
+
+    .stage-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-block-end: 20px;
+      border-block-end: 1px solid var(--brand-band-rule);
+      margin-block-end: 20px;
+    }
+
+    .stage-title {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: var(--size-body);
+      color: var(--color-band-ink);
+    }
+
+    .stage-sub {
+      font-size: var(--size-sm);
+      color: var(--color-band-muted);
+      margin-block-start: 4px;
+    }
+
+    /* Controles segmentados (único formato em pílula fora de botões) */
+    .segmented {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--brand-band-rule);
+      background-color: var(--brand-navy);
+      overflow-x: auto;
+      max-width: 100%;
+      scrollbar-width: none;
+    }
+
+    .segmented::-webkit-scrollbar {
+      display: none;
+    }
+
+    .segmented--light {
+      border-color: var(--brand-navy);
+      background-color: var(--brand-paper-2);
+    }
+
+    .segmented [role="tab"] {
+      position: relative;
+      flex: none;
+      border: 0;
+      border-radius: var(--radius-pill);
+      background: transparent;
+      color: var(--color-band-muted);
+      font-family: var(--font-body);
+      font-size: var(--size-sm);
+      font-weight: 700;
+      padding: 9px 18px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 180ms var(--ease-out), color 180ms var(--ease-out);
+    }
+
+    .segmented [role="tab"][aria-selected="true"] {
+      background-color: var(--brand-peach);
+      color: var(--brand-navy);
+    }
+
+    .segmented [role="tab"][aria-selected="true"]::after {
+      content: "";
+      position: absolute;
+      inset-inline: 18px;
+      inset-block-end: 3px;
+      border-block-end: 2px solid var(--brand-navy);
+    }
+
+    .segmented--light [role="tab"] {
+      color: var(--color-muted);
+    }
+
+    .segmented--light [role="tab"][aria-selected="true"] {
+      background-color: var(--brand-navy);
+      color: var(--color-band-ink);
+    }
+
+    .segmented--light [role="tab"][aria-selected="true"]::after {
+      border-block-end-color: var(--brand-peach);
+    }
+
+    .chart-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px 24px;
+      margin-block-end: 16px;
+      font-size: var(--size-sm);
+      color: var(--color-band-muted);
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .legend-swatch {
+      width: 16px;
+      height: 3px;
+      display: inline-block;
+    }
+
+    .legend-swatch--dashed {
+      background: repeating-linear-gradient(90deg, currentColor 0 5px, transparent 5px 8px);
+    }
+
+    .stage-canvas {
+      position: relative;
+      width: 100%;
+    }
+
+    .stage-canvas svg {
+      width: 100%;
+      height: auto;
+      overflow: visible;
+    }
+
+    .chart-readout {
+      margin-block-start: 16px;
+      padding-block-start: 16px;
+      border-block-start: 1px solid var(--brand-band-rule);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 24px;
+      font-size: var(--size-sm);
+      color: var(--color-band-muted);
+    }
+
+    .chart-readout strong {
+      color: var(--brand-peach);
+      font-weight: 700;
+    }
+
+    /* Bloco elevado único da página (Meridiem .well) */
+    .well {
+      background-color: var(--brand-paper-2);
+      color: var(--brand-navy);
+      border: 2px solid var(--brand-navy);
+      padding: 36px;
+      position: relative;
+      box-shadow: 10px 10px 0 var(--brand-peach);
+    }
+
+    .well::after {
+      content: "";
+      position: absolute;
+      inset: 7px;
+      border: 1px solid var(--brand-terracotta);
+      pointer-events: none;
+    }
+
+    /* Lista editorial de 5 leituras */
+    .readings-grid {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 32px;
+      align-items: start;
+    }
+
+    .readings-lead {
+      grid-column: span 5;
+    }
+
+    .readings-list {
+      grid-column: span 7;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      border-block-start: 2px solid var(--brand-navy);
+    }
+
+    .readings-list li {
+      display: grid;
+      grid-template-columns: 36px minmax(0, 1fr);
+      gap: 16px;
+      padding-block: 20px;
+      border-block-end: 1px solid var(--brand-rule);
+    }
+
+    .reading-num {
+      font-family: var(--font-display);
+      font-weight: 700;
+      color: var(--color-accent);
+      font-size: var(--size-body);
+    }
+
+    /* Seção 2: Comparação de visões + gráficos */
+    .two-views {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 32px;
+      margin-block-end: 40px;
+    }
+
+    .view-panel {
+      padding: 28px;
+      border: 1px solid var(--brand-navy);
+      background-color: var(--brand-paper);
+    }
+
+    .view-panel--cautious {
+      background-color: var(--brand-navy);
+      color: var(--color-band-ink);
+    }
+
+    .view-panel--cautious p {
+      color: var(--color-band-muted);
+    }
+
+    .view-metric {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: clamp(2.25rem, 3.2vw, 3.25rem);
+      line-height: 1;
+      letter-spacing: -0.03em;
+      margin-block: 12px 16px;
+    }
+
+    .view-panel--cautious .view-metric {
+      color: var(--brand-peach);
+    }
+
+    .charts-split {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 32px;
+      margin-block-end: 32px;
+    }
+
+    .chart-box {
+      border: 1px solid var(--brand-rule);
+      background-color: var(--brand-paper-2);
+      padding: 24px;
+    }
+
+    .band-paper-2 .chart-box {
+      background-color: var(--brand-paper);
+    }
+
+    .chart-box h3 {
+      margin-block-end: 6px;
+    }
+
+    .chart-caption {
+      font-size: var(--size-sm);
+      color: var(--color-muted);
+      margin-block-end: 20px;
+    }
+
+    /* Tabelas responsivas (Modern Web Guidance) */
+    .table-wrapper {
+      overflow: auto;
+      max-inline-size: 100%;
+      border: 1px solid var(--brand-navy);
+      background-color: var(--brand-paper-2);
+      container-type: inline-size;
+    }
+
+    .table-wrapper:focus-visible {
+      outline: 2px solid var(--color-accent);
+      outline-offset: 2px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      font-size: var(--size-sm);
+      line-height: 1.45;
+      text-align: left;
+    }
+
+    caption {
+      text-align: left;
+      padding: 14px 16px;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: var(--size-body);
+      color: var(--color-ink);
+      background-color: var(--brand-paper);
+      border-block-end: 1px solid var(--brand-navy);
+    }
+
+    thead {
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 2;
+    }
+
+    thead th {
+      background-color: var(--brand-navy);
+      color: var(--color-band-ink);
+      font-family: var(--font-body);
+      font-weight: 700;
+      padding: 12px 14px;
+      border-block-end: 1px solid var(--brand-band-rule);
+      white-space: nowrap;
+    }
+
+    tbody th,
+    tbody td {
+      padding: 12px 14px;
+      border-block-end: 1px solid var(--brand-rule);
+      vertical-align: top;
+    }
+
+    tbody th {
+      position: sticky;
+      inset-inline-start: 0;
+      z-index: 1;
+      background-color: var(--brand-paper-2);
+      font-weight: 700;
+      color: var(--color-ink);
+      border-inline-end: 1px solid var(--brand-rule);
+    }
+
+    tbody tr:last-child th,
+    tbody tr:last-child td {
+      border-block-end: 0;
+    }
+
+    .num {
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    /* Matriz Heatmap de Sazonalidade */
+    .heatmap-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-block-end: 20px;
+    }
+
+    .heatmap-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: var(--size-sm);
+      color: var(--color-muted);
+    }
+
+    .heat-key {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .heat-box {
+      width: 16px;
+      height: 16px;
+      border: 1px solid var(--brand-navy);
+      display: inline-block;
+    }
+
+    .heat-high {
+      background-color: var(--brand-navy);
+      color: var(--color-band-ink);
+      font-weight: 700;
+    }
+
+    .heat-peak {
+      background-color: var(--color-accent);
+      color: var(--color-accent-ink);
+      font-weight: 700;
+    }
+
+    .heat-mid {
+      background-color: var(--brand-paper-2);
+      color: var(--color-ink);
+    }
+
+    .heat-warm {
+      background-color: var(--brand-peach);
+      color: var(--brand-navy);
+      font-weight: 700;
+    }
+
+    .heat-low {
+      background-color: var(--brand-surface-alt);
+      color: var(--color-muted);
+    }
+
+    .heatmap-table tbody tr {
+      transition: opacity 180ms var(--ease-out);
+    }
+
+    .heatmap-table tbody tr.is-dimmed {
+      opacity: 0.24;
+    }
+
+    .heatmap-table td {
+      text-align: center;
+      padding: 10px 8px;
+      border-inline-end: 1px solid rgba(18, 48, 125, 0.1);
+      white-space: nowrap;
+    }
+
+    /* Grade dos 4 ciclos + El Niño */
+    .cycles-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 28px 36px;
+      margin-block: 40px;
+    }
+
+    .cycle-item {
+      border-block-start: 2px solid var(--brand-navy);
+      padding-block-start: 16px;
+    }
+
+    .cycle-item h3 {
+      margin-block-end: 8px;
+    }
+
+    .climate-band {
+      background-color: var(--brand-paper-2);
+      border: 1px solid var(--brand-navy);
+      padding: 28px;
+      margin-block-start: 36px;
+    }
+
+    .climate-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      gap: 32px;
+      align-items: center;
+      margin-block-start: 16px;
+    }
+
+    /* Seção 4: Canais e Tabs acessíveis com hidden="until-found" */
+    .channel-visual {
+      border: 1px solid var(--brand-navy);
+      background-color: var(--brand-paper-2);
+      padding: 28px;
+      margin-block-end: 36px;
+    }
+
+    .channel-bar-wrap {
+      margin-block: 20px 14px;
+    }
+
+    .channel-stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+      margin-block-start: 24px;
+      padding-block-start: 24px;
+      border-block-start: 1px solid var(--brand-rule);
+    }
+
+    .stat-big {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: clamp(1.75rem, 2.2vw, 2.35rem);
+      line-height: 1.05;
+      color: var(--brand-navy);
+      margin-block-end: 6px;
+    }
+
+    .stat-big--accent {
+      color: var(--color-accent);
+    }
+
+    /* Tabs com hidden="until-found" (estilo no wrapper interno, nunca no painel) */
+    .tabs-block {
+      margin-block-start: 32px;
+    }
+
+    .tabs-bar {
+      display: flex;
+      align-items: center;
+      gap: 0;
+      border-block-end: 2px solid var(--brand-navy);
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .tabs-bar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .tabs-bar [role="tab"] {
+      position: relative;
+      flex: none;
+      border: 0;
+      background: transparent;
+      color: var(--color-muted);
+      font-family: var(--font-display);
+      font-size: var(--size-body);
+      font-weight: 700;
+      padding: 14px 24px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: color 180ms var(--ease-out);
+    }
+
+    .tabs-bar [role="tab"]:hover {
+      color: var(--color-ink);
+    }
+
+    .tabs-bar [role="tab"][aria-selected="true"] {
+      color: var(--color-accent);
+    }
+
+    .tabs-bar [role="tab"][aria-selected="true"]::after {
+      content: "";
+      position: absolute;
+      inset-inline: 0;
+      inset-block-end: -2px;
+      border-block-end: 4px solid var(--color-accent);
+    }
+
+    .tab-panels {
+      display: grid;
+    }
+
+    .tab-panels > [role="tabpanel"] {
+      grid-area: 1 / 1;
+    }
+
+    .tab-panel-inner {
+      padding-block-start: 28px;
+    }
+
+    .behavior-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 32px;
+    }
+
+    /* Seção 5: Trimestres */
+    .quarter-card {
+      border: 1px solid var(--brand-navy);
+      background-color: var(--brand-paper);
+      padding: 32px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px 40px;
+    }
+
+    .quarter-field {
+      border-block-start: 1px solid var(--brand-rule);
+      padding-block-start: 14px;
+    }
+
+    .quarter-field h3 {
+      margin-block-end: 6px;
+      color: var(--brand-navy);
+    }
+
+    .quarter-signal {
+      grid-column: 1 / -1;
+      border-block-start: 2px solid var(--color-accent);
+      padding-block-start: 16px;
+      background-color: var(--brand-paper-2);
+      padding: 18px 20px;
+    }
+
+    .quarter-signal h3 {
+      color: var(--color-accent);
+    }
+
+    /* Accordion / Disclosure nativo (Modern Web Guidance) */
+    details.disclosure {
+      margin-block-start: 24px;
+      border: 1px solid var(--brand-navy);
+      background-color: var(--brand-paper-2);
+    }
+
+    details.disclosure > summary {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 16px 20px;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: var(--size-body);
+      color: var(--color-ink);
+      cursor: pointer;
+      transition: background-color 180ms var(--ease-out);
+    }
+
+    details.disclosure > summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details.disclosure > summary:hover {
+      background-color: var(--brand-paper);
+    }
+
+    details.disclosure > summary::before {
+      content: "";
+      inline-size: 16px;
+      block-size: 16px;
+      flex-shrink: 0;
+      background-color: var(--color-accent);
+      mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 5.5 8 10.5l5-5' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center / contain;
+      -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 5.5 8 10.5l5-5' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center / contain;
+      rotate: -90deg;
+    }
+
+    details.disclosure[open] > summary::before {
+      rotate: 0deg;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      details.disclosure > summary::before {
+        transition: rotate 180ms var(--ease-out);
+      }
+
+      details.disclosure::details-content {
+        interpolate-size: allow-keywords;
+        overflow: clip;
+        contain: layout;
+        transition: block-size 220ms var(--ease-out), content-visibility 220ms allow-discrete;
+      }
+
+      details.disclosure:not([open])::details-content {
+        block-size: 0;
+      }
+    }
+
+    .disclosure-body {
+      padding: 0 20px 24px;
+      border-block-start: 1px solid var(--brand-rule);
+      padding-block-start: 20px;
+    }
+
+    /* Seção 6: Fechamento Navy + Sol concêntrico Meridiem */
+    .closing {
+      position: relative;
+      overflow: hidden;
+      background-color: var(--brand-navy);
+      color: var(--color-band-ink);
+      padding-block: clamp(72px, 9vw, 128px);
+    }
+
+    .closing-sun {
+      position: absolute;
+      inset-inline-end: -140px;
+      inset-block-end: -160px;
+      width: 460px;
+      height: 460px;
+      pointer-events: none;
+      opacity: 0.92;
+    }
+
+    .closing-inner {
+      position: relative;
+      z-index: 1;
+    }
+
+    .fronts-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 28px 40px;
+      margin-block: 40px 48px;
+    }
+
+    .front-item {
+      border-block-start: 1px solid var(--brand-band-rule);
+      padding-block-start: 18px;
+    }
+
+    .front-num {
+      font-family: var(--font-display);
+      font-weight: 700;
+      color: var(--brand-peach);
+      margin-block-end: 6px;
+      display: block;
+    }
+
+    .front-item p {
+      color: var(--color-band-muted);
+    }
+
+    .closing-cta-box {
+      max-width: 720px;
+      border-block-start: 2px solid var(--brand-peach);
+      padding-block-start: 28px;
+    }
+
+    .closing-cta-box p {
+      color: var(--color-band-muted);
+      margin-block-end: 24px;
+    }
+
+    footer.site-footer {
+      background-color: var(--brand-night);
+      color: var(--color-band-muted);
+      border-block-start: 1px solid var(--brand-band-rule);
+      padding-block: 28px;
+      font-size: var(--size-sm);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    /* Responsivo */
+    @media (max-width: 960px) {
+      .nav-links {
+        display: none;
+      }
+
+      .section-head,
+      .readings-grid,
+      .two-views,
+      .charts-split,
+      .cycles-grid,
+      .climate-grid,
+      .channel-stats,
+      .behavior-grid,
+      .quarter-card,
+      .fronts-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .readings-lead,
+      .readings-list {
+        grid-column: auto;
+      }
+
+      .well {
+        box-shadow: none;
+        padding: 24px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .stage,
+      .view-panel,
+      .chart-box,
+      .climate-band,
+      .channel-visual,
+      .quarter-card {
+        padding: 18px;
+      }
+
+      .btn--nav {
+        padding: 0 16px;
+        height: 40px;
+      }
+
+      .closing-sun {
+        width: 300px;
+        height: 300px;
+        inset-inline-end: -100px;
+        inset-block-end: -120px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *, *::before, *::after {
+        transition: none !important;
+        animation: none !important;
+      }
+    }
+
+    @media print {
+      .nav, .segmented, .tabs-bar, .btn {
+        display: none !important;
+      }
+
+      .hero {
+        padding-block-start: 24px;
+      }
+
+      [hidden="until-found"] {
+        display: block !important;
+        content-visibility: visible !important;
+      }
+
+      .tab-panels {
+        display: block !important;
+      }
+
+      details.disclosure {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="meridiem-mark" viewBox="0 0 100 100">
+      <rect width="100" height="100" rx="22" fill="#124BCC"/>
+      <path d="M50 12 L68 50 L32 50 Z" fill="#FFFFFF"/>
+      <path d="M32 50 L68 50 L50 90 Z" fill="#D9456C"/>
+      <circle cx="50" cy="50" r="10.5" fill="#FFFFFF"/>
+      <circle cx="50" cy="50" r="6" fill="#124BCC"/>
+    </symbol>
+    <symbol id="icon-arrow" viewBox="0 0 14 14">
+      <path d="M2 7h10M8 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </svg>
+
+  <nav class="nav" id="site-nav" aria-label="Navegação do relatório">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#topo">
+        <svg aria-hidden="true"><use href="#meridiem-mark"/></svg>
+        Meridiem Inc.
+      </a>
+      <ul class="nav-links">
+        <li><a href="#resumo">2027 em uma página</a></li>
+        <li><a href="#leituras">Duas leituras</a></li>
+        <li><a href="#sazonalidade">Sazonalidade e clima</a></li>
+        <li><a href="#canais">Canais e jornada</a></li>
+        <li><a href="#trimestres">Mapa trimestral</a></li>
+        <li><a href="#plano-fechado">Ao longo de 2027</a></li>
+      </ul>
+      <a class="btn btn--nav" href="#plano-fechado">Ao longo de 2027</a>
+    </div>
+  </nav>
+
+  <header class="hero" id="topo">
+    <div class="wrap">
+      <div class="hero-top">
+        <h1>Planejamento 2027 no mercado de Beleza, Perfumaria e Cosméticos no Brasil</h1>
+        <p class="hero-copy">Leitura de mercado, comportamento e sazonalidade para decidir metas, verba e canais antes da virada do ano.</p>
+        <p class="hero-meta">Meridiem Inc. | Dezembro de 2026 | Base pública verificada (2024 a 2026)</p>
+      </div>
+
+      <div class="stage" aria-label="Gráfico interativo de sazonalidade por categoria em HPPC Brasil">
+        <div class="stage-bar">
+          <div>
+            <div class="stage-title">Quatro ciclos sazonais no mesmo mercado (base 100 = média anual)</div>
+            <div class="stage-sub">Passe o cursor ou selecione um mês para comparar os índices mensais do Google Trends Brasil (2024 a 2026).</div>
+          </div>
+          <div class="segmented" role="tablist" aria-label="Filtro de curvas sazonais" id="hero-chart-tabs">
+            <button type="button" role="tab" aria-selected="true" data-mode="all">Visão geral (4 ciclos)</button>
+            <button type="button" role="tab" aria-selected="false" tabindex="-1" data-mode="climate">Verão vs. Inverno</button>
+            <button type="button" role="tab" aria-selected="false" tabindex="-1" data-mode="retail">Datas e reposição</button>
+          </div>
+        </div>
+
+        <div class="chart-legend" id="hero-legend">
+          <span class="legend-item"><span class="legend-swatch" style="background:var(--brand-peach)"></span>Protetor solar (pico 138,7 em dez)</span>
+          <span class="legend-item"><span class="legend-swatch" style="background:var(--brand-magenta)"></span>Hidratante facial (pico 121,8 em jul)</span>
+          <span class="legend-item"><span class="legend-swatch" style="background:#8EB2FF"></span>Perfume (pico 118,1 em dez)</span>
+          <span class="legend-item"><span class="legend-swatch legend-swatch--dashed" style="color:var(--brand-terracotta)"></span>Shampoo (perene, 94,6 a 108,7)</span>
+        </div>
+
+        <div class="stage-canvas">
+          <svg id="hero-svg" viewBox="0 0 1000 300" role="img" aria-label="Curvas mensais de sazonalidade de janeiro a dezembro para protetor solar, hidratante facial, perfume e shampoo no Brasil."></svg>
+        </div>
+
+        <div class="chart-readout" id="hero-readout" aria-live="polite">
+          <span><strong>Dezembro (base 2024 e 2025):</strong> Protetor solar 138,7 | Hidratante facial 83,2 | Perfume 118,1 | Shampoo 101,4</span>
+          <span>Faixa de referência: alta a partir de 112, baixa abaixo de 88</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- SEÇÃO 1 -->
+    <section class="section band-paper" id="resumo" aria-labelledby="h-resumo">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="h-resumo">O ano de 2027 em uma página</h2>
+          <p class="section-intro">Quem desenha o plano de 2027 em Higiene Pessoal, Perfumaria e Cosméticos (HPPC) no Brasil precisa lidar com dois movimentos ao mesmo tempo.</p>
+        </div>
+
+        <div class="readings-grid">
+          <div class="readings-lead">
+            <div class="well">
+              <p>De um lado, o país ocupa o terceiro lugar mundial em consumo de beleza e cuidados pessoais, com faturamento anual de varejo estimado entre R$ 175 bilhões e R$ 200 bilhões (cerca de 2% do Produto Interno Bruto, segundo a Associação Brasileira da Indústria de Higiene Pessoal, Perfumaria e Cosméticos, ABIHPEC) e presença em 100% dos domicílios.</p>
+              <p>De outro, 2027 reúne atividade econômica fraca, juros altos, famílias endividadas e o início prático da Reforma Tributária sobre preços e capital de giro.</p>
+            </div>
+
+            <details class="disclosure">
+              <summary>Ver escopo completo e fontes públicas do estudo</summary>
+              <div class="disclosure-body">
+                <p>Este estudo cruza dois conjuntos de dados públicos para ajudar você a definir metas, orçamento e calendário em 2027:</p>
+                <p>1. A evolução real das buscas no Brasil entre janeiro de 2024 e novembro de 2026, medida por séries semanais do Google Trends em dez subcategorias representativas de HPPC (protetor solar, hidratante facial, creme facial, hidratante corporal, skincare, desodorante, perfume, maquiagem, shampoo e sabonete), comparada ao volume físico do varejo na Pesquisa Mensal de Comércio (PMC) do IBGE.</p>
+                <p>2. As projeções econômicas, climáticas, regulatórias e de consumo para 2027, reunindo Banco Central (Boletim Focus de 7 de dezembro de 2026), Confederação Nacional do Comércio (CNC), ABIHPEC, Euromonitor, Mintel, Kantar, NielsenIQ, Abrafarma, IQVIA, Instituto Nacional de Meteorologia (INMET), Agência Nacional de Vigilância Sanitária (ANVISA) e relatórios do Itaú BBA sobre o varejo de beleza.</p>
+              </div>
+            </details>
+          </div>
+
+          <ol class="readings-list" aria-label="Cinco leituras práticas para 2027">
+            <li>
+              <span class="reading-num">01</span>
+              <div>
+                <h3>Calibrar metas entre 4% e 7% ao ano</h3>
+                <p>A indústria convive com uma projeção otimista (cerca de 7% ao ano) e uma projeção cautelosa (cerca de 4% ao ano), e ambas se apoiam em sinais reais. Você protege caixa e volume quando usa a faixa mais cautelosa como base de meta, e concentra o investimento de crescimento em skincare e cuidados faciais, onde a procura avança em dois dígitos.</p>
+              </div>
+            </li>
+            <li>
+              <span class="reading-num">02</span>
+              <div>
+                <h3>Abandonar o calendário único de mídia</h3>
+                <p>HPPC não segue um calendário único. O mercado opera em quatro ciclos sazonais distintos, e dois deles se comportam de maneira oposta: protetor solar sobe no verão e cai no inverno, enquanto hidratante facial e creme facial sobem no inverno e caem em dezembro.</p>
+              </div>
+            </li>
+            <li>
+              <span class="reading-num">03</span>
+              <div>
+                <h3>Usar o clima como gatilho entre Q1 e Q2</h3>
+                <p>Um evento forte de El Niño entre novembro de 2026 e março de 2027 tende a prolongar a procura por itens de calor no primeiro trimestre e pode atrasar a chegada do frio que dispara as compras de hidratação facial no segundo trimestre.</p>
+              </div>
+            </li>
+            <li>
+              <span class="reading-num">04</span>
+              <div>
+                <h3>Separar onde o consumidor busca de onde ele descobre</h3>
+                <p>A estabilidade de buscas no Google em protetor solar e maquiagem convive com crescimento no varejo físico, porque parte da descoberta e da reposição passou para a gôndola da farmácia, para o atacarejo e para o vídeo curto (como o TikTok Shop), enquanto a busca ativa cresce onde existe dúvida técnica sobre ingredientes e rotinas.</p>
+              </div>
+            </li>
+            <li>
+              <span class="reading-num">05</span>
+              <div>
+                <h3>Usar rotinas e prova científica para defender margem</h3>
+                <p>Com a transição tributária pressionando os preços ao consumidor em cerca de 5%, organizar ofertas por rotina com comprovação de eficácia ajuda a sustentar margem frente ao avanço de marcas próprias.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 2 -->
+    <section class="section band-paper-2" id="leituras" aria-labelledby="h-leituras">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="h-leituras">As duas leituras da indústria para 2027</h2>
+          <p class="section-intro">Entender o que cada projeção observa ajuda você a calibrar metas sem inflar expectativas de volume além do poder de compra do consumidor, nem cortar investimento nas linhas que atraem novos compradores.</p>
+        </div>
+
+        <div class="two-views">
+          <article class="view-panel">
+            <h3>Visão otimista (médio prazo e hábitos)</h3>
+            <div class="view-metric">7,0% a 7,2% a.a.</div>
+            <p>Projeções da Euromonitor e da ABIHPEC partem do comportamento de médio prazo do consumidor brasileiro. Essa perspectiva se sustenta no peso cultural da categoria, na ampliação das rotinas de skincare, no avanço de itens de maior valor nas farmácias e na posição do país no mercado global (segundo lugar em fragrâncias e desodorantes e terceiro em proteção solar e cuidados capilares). O salto das buscas por skincare (+30,4% em 2026 sobre 2025), creme facial (+13,7%) e hidratante facial (+12,9%) mostra que o interesse por novos hábitos de cuidado continua crescendo.</p>
+          </article>
+
+          <article class="view-panel view-panel--cautious">
+            <h3>Visão cautelosa (bolso e caixa em 2027)</h3>
+            <div class="view-metric">Cerca de 4% a.a.</div>
+            <p>Relatórios do Itaú BBA que repercutem estimativas do Grupo Boticário olham para o bolso das famílias e para o caixa das empresas especificamente em 2027. Esse ritmo mais moderado acompanha o varejo físico medido pelo IBGE (alta acumulada de 4,5% em 2026 até outubro em artigos farmacêuticos e de perfumaria) e o ambiente econômico e tributário da virada do ano, marcado por PIB de 0,71%, Selic de 13,00% e pressão estimada de 5% nos preços pela CBS.</p>
+          </article>
+        </div>
+
+        <div class="charts-split">
+          <div class="chart-box">
+            <h3>Pressões macroeconômicas e fiscais na entrada de 2027</h3>
+            <p class="chart-caption">Referências públicas: Boletim Focus (07/12/2026), IBGE PMC (out/2026), CNC Peic (out/2026) e Itaú BBA / Grupo Boticário.</p>
+            <svg viewBox="0 0 540 270" role="img" aria-label="Gráfico de barras horizontais comparando PIB 0,71%, projeção cautelosa 4,0%, IBGE varejo 4,5%, efeito CBS 5,0%, IPCA 5,32%, projeção otimista 7,2% e Selic 13,00%.">
+              <g font-family="Calibri, Carlito, Segoe UI, sans-serif" font-size="13" fill="#12307D">
+                <text x="0" y="24">PIB Brasil 2027 (Focus)</text>
+                <rect x="210" y="10" width="16" height="18" fill="#415385"/>
+                <text x="234" y="24" font-weight="700">0,71%</text>
+
+                <text x="0" y="60">Crescimento HPPC cauteloso</text>
+                <rect x="210" y="46" width="88" height="18" fill="#223C82"/>
+                <text x="306" y="60" font-weight="700">4,0%</text>
+
+                <text x="0" y="96">Varejo físico 2026 (IBGE PMC)</text>
+                <rect x="210" y="82" width="99" height="18" fill="#12307D"/>
+                <text x="317" y="96" font-weight="700">+4,5%</text>
+
+                <text x="0" y="132">Pressão de preço CBS 2027</text>
+                <rect x="210" y="118" width="110" height="18" fill="#C63A60"/>
+                <text x="328" y="132" font-weight="700" fill="#C63A60">+5,0%</text>
+
+                <text x="0" y="168">Inflação IPCA 2027 (Focus)</text>
+                <rect x="210" y="154" width="117" height="18" fill="#C63A60"/>
+                <text x="335" y="168" font-weight="700" fill="#C63A60">5,32%</text>
+
+                <text x="0" y="204">Crescimento HPPC otimista</text>
+                <rect x="210" y="190" width="158" height="18" fill="#12307D"/>
+                <text x="376" y="204" font-weight="700">7,2%</text>
+
+                <text x="0" y="240">Taxa Selic fim de 2027 (Focus)</text>
+                <rect x="210" y="226" width="286" height="18" fill="#01135A"/>
+                <text x="502" y="240" font-weight="700">13,0%</text>
+              </g>
+              <line x1="210" y1="4" x2="210" y2="254" stroke="#EBCFA4" stroke-width="1"/>
+            </svg>
+            <p style="font-size: var(--size-sm); color: var(--color-muted); margin-block-start: 8px;">Complemento de contexto: dólar projetado em R$ 5,50 (Focus), 81,6% das famílias endividadas e 29,3% inadimplentes (CNC Peic, out/2026).</p>
+          </div>
+
+          <div class="chart-box">
+            <h3>Tração de buscas por subcategoria (2026 vs. 2025)</h3>
+            <p class="chart-caption">Variação da média mensal de busca no Google Trends Brasil (jan a nov/2026 frente à média anual de 2025).</p>
+            <svg id="yoy-svg" viewBox="0 0 540 296" role="img" aria-label="Gráfico de barras mostrando variação de busca em 2026 vs 2025: skincare +30,4%, creme facial +13,7%, hidratante facial +12,9%, shampoo +11,8%, desodorante +10,0%, perfume +8,2%, hidratante corporal +7,9%, sabonete +7,3%, protetor solar 0,0%, maquiagem -0,6%."></svg>
+          </div>
+        </div>
+
+        <details class="disclosure">
+          <summary>Abrir tabela completa de indicadores macroeconômicos e tributários para 2027</summary>
+          <div class="disclosure-body">
+            <div tabindex="0" role="region" aria-labelledby="cap-macro" class="table-wrapper">
+              <table>
+                <caption id="cap-macro">Premissas macroeconômicas, fiscais e de varejo para 2027</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Indicador ou vetor para 2027</th>
+                    <th scope="col">Dado ou faixa projetada</th>
+                    <th scope="col">Fonte e referência</th>
+                    <th scope="col">Impacto prático em 2027</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Crescimento do PIB brasileiro em 2027</th>
+                    <td>0,71% (abaixo de 1,70% em 2026)</td>
+                    <td>Banco Central, Boletim Focus (07/12/2026)</td>
+                    <td>A renda agregada cresce pouco, o que reduz o avanço automático do mercado e exige ganho de participação ou aumento de valor por cesta</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Inflação oficial (IPCA) em 2027</th>
+                    <td>5,32% (frente a 5,18% em 2026)</td>
+                    <td>Banco Central, Boletim Focus (07/12/2026)</td>
+                    <td>O orçamento apertado aumenta a sensibilidade a preço nas classes C e D e favorece embalagens econômicas e promoções</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Taxa básica de juros (Selic) no fim de 2027</th>
+                    <td>13,00% ao ano (frente a 13,75% em 2026)</td>
+                    <td>Banco Central, Boletim Focus (07/12/2026)</td>
+                    <td>O crédito caro pressiona o capital de giro de distribuidores e varejistas e restringe compras parceladas de maior ticket</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Câmbio (dólar) no fim de 2027</th>
+                    <td>R$ 5,50</td>
+                    <td>Banco Central, Boletim Focus (07/12/2026)</td>
+                    <td>Mantém elevado o custo de ativos, filtros solares e fragrâncias importadas</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Endividamento e inadimplência das famílias</th>
+                    <td>81,6% endividadas e 29,3% inadimplentes</td>
+                    <td>CNC, Pesquisa Peic (out/2026)</td>
+                    <td>O consumidor inicia 2027 cauteloso, priorizando itens essenciais e concentrando compras maiores em datas de desconto</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Pressão tributária em 2027 (CBS e fim do regime monofásico)</th>
+                    <td>Alta estimada em cerca de 5% nos preços ao consumidor de HPPC</td>
+                    <td>Itaú BBA e Grupo Boticário (2026, cobertura especializada)</td>
+                    <td>Pressiona a margem das marcas: repassar integralmente o imposto pode frear o volume em itens sensíveis a preço, enquanto absorver o custo reduz a rentabilidade</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Regras diferenciadas da Reforma Tributária</th>
+                    <td>Redução de 60% de alíquota em higiene básica (como sabonete em barra), isenção em higiene menstrual e alíquota padrão em cosméticos, hidratantes e perfumaria</td>
+                    <td>Lei Complementar nº 214/2025 e ABIHPEC (2025/2026)</td>
+                    <td>O impacto fiscal varia dentro do próprio portfólio e exige simulação de preço linha a linha antes de janeiro</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Varejo físico de farmácia e perfumaria</th>
+                    <td>Alta de 4,5% no acumulado de 2026 até outubro e de 5,0% em 12 meses</td>
+                    <td>IBGE, Pesquisa Mensal de Comércio (out/2026)</td>
+                    <td>Sustenta a faixa de 4% a 5% como piso realista para metas de volume, tratando 7% como teto dependente de mix e preço</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </details>
+
+        <details class="disclosure">
+          <summary>Abrir tabela completa de evolução de buscas (2024 a 2026) por subcategoria</summary>
+          <div class="disclosure-body">
+            <p style="margin-block-end: 16px;">Os números de 2026 cobrem os onze meses fechados até novembro (comparando a média mensal de 2026 com a média anual de 2025). Os termos hidratante corporal e creme facial foram medidos em escala própria de 0 a 100 para evitar distorção frente ao alto volume absoluto de protetor solar.</p>
+            <div tabindex="0" role="region" aria-labelledby="cap-yoy" class="table-wrapper">
+              <table>
+                <caption id="cap-yoy">Evolução anual de interesse de busca no Google Trends Brasil (2024 a 2026)</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Subcategoria</th>
+                    <th scope="col" class="num">Média 2024 (12m)</th>
+                    <th scope="col" class="num">Média 2025 (12m)</th>
+                    <th scope="col" class="num">Var. 2025 vs. 2024</th>
+                    <th scope="col" class="num">Média 2026 (11m)</th>
+                    <th scope="col" class="num">Var. 2026 vs. 2025</th>
+                    <th scope="col">Leitura de tração para 2027</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Skincare (termo amplo)</th>
+                    <td class="num">6,85</td>
+                    <td class="num">7,75</td>
+                    <td class="num">+13,3%</td>
+                    <td class="num">10,11</td>
+                    <td class="num"><strong>+30,4%</strong></td>
+                    <td>Expansão acelerada, com espaço para ampliar base e ticket por meio de rotinas</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Creme facial (escala 0 a 100)</th>
+                    <td class="num">64,70</td>
+                    <td class="num">69,15</td>
+                    <td class="num">+6,9%</td>
+                    <td class="num">78,64</td>
+                    <td class="num"><strong>+13,7%</strong></td>
+                    <td>Alta consistente em dois anos, com forte receptividade a ativos e eficácia</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Hidratante facial</th>
+                    <td class="num">7,65</td>
+                    <td class="num">7,91</td>
+                    <td class="num">+3,4%</td>
+                    <td class="num">8,93</td>
+                    <td class="num"><strong>+12,9%</strong></td>
+                    <td>Aceleração nítida em 2026, acompanhando a ampliação do cuidado diário</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Shampoo</th>
+                    <td class="num">24,47</td>
+                    <td class="num">26,11</td>
+                    <td class="num">+6,7%</td>
+                    <td class="num">29,20</td>
+                    <td class="num">+11,8%</td>
+                    <td>Crescimento contínuo em item essencial, puxado por tratamentos específicos</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Desodorante</th>
+                    <td class="num">7,82</td>
+                    <td class="num">7,34</td>
+                    <td class="num">-6,1%</td>
+                    <td class="num">8,07</td>
+                    <td class="num">+10,0%</td>
+                    <td>Recuperação forte em 2026 após recuo em 2025, com giro alto e sensibilidade a preço</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Perfume</th>
+                    <td class="num">58,39</td>
+                    <td class="num">64,45</td>
+                    <td class="num">+10,4%</td>
+                    <td class="num">69,75</td>
+                    <td class="num">+8,2%</td>
+                    <td>Demanda constante e recorrente, ancorada em datas presenteáveis</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Hidratante corporal (escala 0 a 100)</th>
+                    <td class="num">58,86</td>
+                    <td class="num">65,70</td>
+                    <td class="num">+11,6%</td>
+                    <td class="num">70,89</td>
+                    <td class="num">+7,9%</td>
+                    <td>Crescimento sustentado por dois anos seguidos, equilibrando volume e valor</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Sabonete</th>
+                    <td class="num">16,96</td>
+                    <td class="num">17,68</td>
+                    <td class="num">+4,3%</td>
+                    <td class="num">18,97</td>
+                    <td class="num">+7,3%</td>
+                    <td>Crescimento estável em item básico, com alívio tributário parcial na reforma</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Protetor solar</th>
+                    <td class="num">52,20</td>
+                    <td class="num">51,26</td>
+                    <td class="num">-1,8%</td>
+                    <td class="num">51,26</td>
+                    <td class="num">0,0%</td>
+                    <td>Volume absoluto alto, mas estável nas buscas. Crescer depende de ganhar participação ou estimular uso fora do verão</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Maquiagem</th>
+                    <td class="num">14,45</td>
+                    <td class="num">13,40</td>
+                    <td class="num">-7,3%</td>
+                    <td class="num">13,31</td>
+                    <td class="num">-0,6%</td>
+                    <td>Estável no buscador tradicional após queda em 2025, com parte da descoberta migrando para vídeo curto</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 3 -->
+    <section class="section band-alt" id="sazonalidade" aria-labelledby="h-sazonalidade">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="h-sazonalidade">Os quatro ciclos sazonais de HPPC e o efeito do clima em 2027</h2>
+          <p class="section-intro">Distribuir verba e esforço comercial de forma parecida ao longo do ano reduz o retorno nos meses de pico e gasta investimento em meses de baixa procura.</p>
+        </div>
+
+        <div class="heatmap-controls">
+          <div class="segmented segmented--light" role="tablist" aria-label="Destacar ciclo sazonal na matriz" id="heatmap-tabs">
+            <button type="button" role="tab" aria-selected="true" data-cycle="all">Todas (10)</button>
+            <button type="button" role="tab" aria-selected="false" tabindex="-1" data-cycle="verao">Verão e calor</button>
+            <button type="button" role="tab" aria-selected="false" tabindex="-1" data-cycle="inverno">Inverno e pele</button>
+            <button type="button" role="tab" aria-selected="false" tabindex="-1" data-cycle="datas">Presentes e eventos</button>
+            <button type="button" role="tab" aria-selected="false" tabindex="-1" data-cycle="perene">Reposição contínua</button>
+          </div>
+          <div class="heatmap-legend" aria-label="Legenda de cores do mapa de calor">
+            <span class="heat-key"><span class="heat-box heat-peak"></span>Pico extremo (&ge; 125)</span>
+            <span class="heat-key"><span class="heat-box heat-high"></span>Alta (112 a 124)</span>
+            <span class="heat-key"><span class="heat-box heat-warm"></span>Pulso (105 a 111)</span>
+            <span class="heat-key"><span class="heat-box heat-mid"></span>Transição (88 a 104)</span>
+            <span class="heat-key"><span class="heat-box heat-low"></span>Baixa (&lt; 88)</span>
+          </div>
+        </div>
+
+        <div tabindex="0" role="region" aria-labelledby="cap-heatmap" class="table-wrapper">
+          <table class="heatmap-table" id="heatmap-table">
+            <caption id="cap-heatmap">Mapa mensal de sazonalidade por subcategoria (base 100 = média anual, 2024 a 2026, dezembro usa 2024 e 2025)</caption>
+            <thead>
+              <tr>
+                <th scope="col">Subcategoria</th>
+                <th scope="col">Jan</th>
+                <th scope="col">Fev</th>
+                <th scope="col">Mar</th>
+                <th scope="col">Abr</th>
+                <th scope="col">Mai</th>
+                <th scope="col">Jun</th>
+                <th scope="col">Jul</th>
+                <th scope="col">Ago</th>
+                <th scope="col">Set</th>
+                <th scope="col">Out</th>
+                <th scope="col">Nov</th>
+                <th scope="col">Dez</th>
+              </tr>
+            </thead>
+            <tbody id="heatmap-body"></tbody>
+          </table>
+        </div>
+
+        <div class="cycles-grid">
+          <article class="cycle-item">
+            <h3>Ciclo 1: Verão e calor (Protetor solar e Desodorante)</h3>
+            <p>Protetor solar oscila com forte amplitude: atinge alta em novembro (128,3), dezembro (138,7) e janeiro (127,1), mantém patamar elevado em fevereiro (112,0) e cai entre abril e julho (mínima de 70,7 em junho). Desodorante acompanha o calor de forma mais contida, com força entre novembro e abril (104,6 a 109,7) e seu único vale em junho (86,0). As buscas por protetor solar começam a reagir em agosto (99,2) e setembro (104,7) antes do salto de novembro, sinalizando uma antecedência estimada de 4 a 6 semanas entre a pesquisa inicial e o pico de compra das férias. Em desodorante, item de reposição rápida, o intervalo entre necessidade e compra fica abaixo de uma semana.</p>
+          </article>
+
+          <article class="cycle-item">
+            <h3>Ciclo 2: Inverno e ressecamento (Hidratante facial, Creme facial e Hidratante corporal)</h3>
+            <p>Hidratante facial e creme facial seguem a curva oposta à da proteção solar. Os dois atingem o pico do ano em julho (121,8 e 120,5) e agosto (117,1 e 114,3) e marcam o menor nível em dezembro (83,2 e 86,4), justamente quando o protetor solar registra seu maior volume. Hidratante corporal soma um pulso de inverno em julho e agosto (108,4 e 110,0) ao pico principal em novembro (121,1), puxado por ofertas de Black Friday e preparação para o verão. O detalhe prático para mídia e trade está na antecipação: as curvas de cuidado facial sobem já em maio (100,9 e 102,0) e junho (109,3 e 106,4). Iniciar a comunicação de inverno apenas em julho significa perder as 4 a 8 semanas em que o consumidor já começou a pesquisar.</p>
+          </article>
+
+          <article class="cycle-item">
+            <h3>Ciclo 3: Datas presenteáveis e eventos (Perfume, Maquiagem e Skincare de fim de ano)</h3>
+            <p>Perfume registra baixa em janeiro (85,4) e fevereiro (85,2), sobe em maio (106,4, Dia das Mães), junho (103,4, Namorados) e agosto (102,0, Pais), e fecha o ano em alta em novembro (114,3) e dezembro (118,1). Maquiagem apresenta um pico curto e acentuado em outubro (145,1, influenciado por Halloween e eventos escolares) e outro em dezembro (118,9), além de pulsos em fevereiro (107,4, Carnaval) e junho (106,6, festas juninas). Skincare concentra seu maior salto em novembro (112,8) e dezembro (125,5), depois de recuar em setembro e outubro.</p>
+          </article>
+
+          <article class="cycle-item">
+            <h3>Ciclo 4: Reposição contínua (Shampoo e Sabonete)</h3>
+            <p>Nenhum mês ultrapassa o corte de alta (112) ou cai abaixo do corte de baixa (88). Shampoo varia entre 94,6 e 108,7, e sabonete entre 92,6 e 108,3, ambos com leve elevação em julho e novembro. Essas linhas pedem distribuição constante e mídia contínua, com reforço pontual nas datas de abastecimento doméstico em novembro.</p>
+          </article>
+        </div>
+
+        <div class="climate-band">
+          <h3>O efeito do Super El Niño no primeiro semestre de 2027</h3>
+          <div class="climate-grid">
+            <div>
+              <p>Análises conjuntas do INMET, da NOAA (agência climática norte-americana) e da Organização Meteorológica Mundial (OMM) apontam um evento forte de El Niño atingindo o pico entre novembro de 2026 e janeiro de 2027, mantendo força até março de 2027. A previsão oficial indica temperaturas acima da média histórica em praticamente todo o Brasil e risco elevado de ondas de calor no Sudeste, Centro-Oeste e interior do Nordeste, com retorno gradual à neutralidade entre abril e junho de 2027.</p>
+              <p>Na operação de 2027, isso produz dois efeitos práticos: procura prolongada por protetor solar e desodorantes até março (estendendo o verão além da média histórica) e risco de atraso na virada de inverno se o outono permanecer quente até maio ou junho. Vale manter parte da verba de transição entre o primeiro e o segundo trimestre ligada à temperatura real, em vez de fixar toda a mudança em uma única data.</p>
+            </div>
+            <div>
+              <svg viewBox="0 0 480 190" role="img" aria-label="Linha do tempo climática do Super El Niño: novembro 2026 a janeiro 2027 pico de intensidade, fevereiro a março 2027 calor acima da média estendendo demanda de verão, abril a junho 2027 transição para neutralidade com risco de atraso no pico de hidratação facial.">
+                <rect x="0" y="16" width="152" height="110" fill="#12307D"/>
+                <text x="14" y="42" fill="#FFDEA6" font-family="Arial, Arimo, sans-serif" font-weight="700" font-size="13">Nov/26 a Jan/27</text>
+                <text x="14" y="64" fill="#FFF3DE" font-family="Calibri, Carlito, sans-serif" font-size="13">Pico do El Niño</text>
+                <text x="14" y="84" fill="#D5DCF3" font-family="Calibri, Carlito, sans-serif" font-size="12">Ondas de calor e</text>
+                <text x="14" y="100" fill="#D5DCF3" font-family="Calibri, Carlito, sans-serif" font-size="12">alta em sol e corpo</text>
+
+                <rect x="164" y="16" width="152" height="110" fill="#C63A60"/>
+                <text x="178" y="42" fill="#FFF9EE" font-family="Arial, Arimo, sans-serif" font-weight="700" font-size="13">Fev a Mar/27</text>
+                <text x="178" y="64" fill="#FFF9EE" font-family="Calibri, Carlito, sans-serif" font-size="13">Calor prolongado</text>
+                <text x="178" y="84" fill="#FFDEA6" font-family="Calibri, Carlito, sans-serif" font-size="12">Sustenta verba de</text>
+                <text x="178" y="100" fill="#FFDEA6" font-family="Calibri, Carlito, sans-serif" font-size="12">verão até o fim do Q1</text>
+
+                <rect x="328" y="16" width="152" height="110" fill="#FFF3DE" stroke="#12307D" stroke-width="1.5"/>
+                <text x="342" y="42" fill="#12307D" font-family="Arial, Arimo, sans-serif" font-weight="700" font-size="13">Abr a Jun/27</text>
+                <text x="342" y="64" fill="#12307D" font-family="Calibri, Carlito, sans-serif" font-size="13">Neutralidade (60-75%)</text>
+                <text x="342" y="84" fill="#415385" font-family="Calibri, Carlito, sans-serif" font-size="12">Gatilho térmico para</text>
+                <text x="342" y="100" fill="#415385" font-family="Calibri, Carlito, sans-serif" font-size="12">virar verba de inverno</text>
+
+                <line x1="0" y1="150" x2="480" y2="150" stroke="#D19977" stroke-width="2"/>
+                <circle cx="76" cy="150" r="6" fill="#12307D"/>
+                <circle cx="240" cy="150" r="6" fill="#C63A60"/>
+                <circle cx="404" cy="150" r="6" fill="#FFDEA6" stroke="#12307D" stroke-width="2"/>
+                <text x="0" y="176" fill="#415385" font-family="Calibri, Carlito, sans-serif" font-size="12">Fontes: INMET, NOAA e OMM (previsão sazonal 2026/2027)</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 4 -->
+    <section class="section band-paper" id="canais" aria-labelledby="h-canais">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="h-canais">Onde o consumidor descobre, compara e compra</h2>
+          <p class="section-intro">A estabilidade nas buscas do Google para protetor solar (0,0% em 2026) e maquiagem (-0,6%) não indica retração de demanda. Parte da descoberta e da recompra mudou de ambiente.</p>
+        </div>
+
+        <div class="channel-visual">
+          <h3>Participação em valor físico na cesta de Higiene e Beleza (NielsenIQ)</h3>
+          <p class="chart-caption">Distribuição do valor físico por canal principal e peso crescente do digital na jornada de compra brasileira.</p>
+          <div class="channel-bar-wrap">
+            <svg viewBox="0 0 960 76" role="img" aria-label="Barra proporcional de valor físico: Farmácias 36,3%, Atacarejo 27,9%, Autosserviço tradicional 27,3% e Outros canais físicos 8,5%.">
+              <rect x="0" y="8" width="348" height="36" fill="#12307D"/>
+              <text x="14" y="31" fill="#FFF3DE" font-family="Arial, Arimo, sans-serif" font-weight="700" font-size="14">Farmácias 36,3%</text>
+
+              <rect x="352" y="8" width="268" height="36" fill="#223C82"/>
+              <text x="366" y="31" fill="#FFF3DE" font-family="Arial, Arimo, sans-serif" font-weight="700" font-size="14">Atacarejo 27,9%</text>
+
+              <rect x="624" y="8" width="262" height="36" fill="#415385"/>
+              <text x="638" y="31" fill="#FFF3DE" font-family="Arial, Arimo, sans-serif" font-weight="700" font-size="14">Autosserviço 27,3%</text>
+
+              <rect x="890" y="8" width="70" height="36" fill="#EBCFA4"/>
+              <text x="902" y="31" fill="#12307D" font-family="Arial, Arimo, sans-serif" font-weight="700" font-size="13">8,5%</text>
+
+              <text x="0" y="66" fill="#415385" font-family="Calibri, Carlito, sans-serif" font-size="13">Canal Farma cresce acima de 10% em valor (Abrafarma supera R$ 130 bilhões e 12 mil lojas), à frente de atacarejo e autosserviço (6% a 7,6%).</text>
+            </svg>
+          </div>
+
+          <div class="channel-stats">
+            <div>
+              <div class="stat-big">&gt; 20% das cestas</div>
+              <p>Taxa de presença de dermocosméticos nas cestas de farmácia (IQVIA), com não medicamentos crescendo acima de 11% ao ano nas redes Abrafarma.</p>
+            </div>
+            <div>
+              <div class="stat-big">&gt; 2x o ticket físico</div>
+              <p>O e-commerce já ultrapassa 30% dos lares brasileiros em HPPC com ticket médio superior ao dobro do canal físico (Kantar).</p>
+            </div>
+            <div>
+              <div class="stat-big stat-big--accent">~30% do GMV</div>
+              <p>Fatia de moda e beleza no TikTok Shop Brasil (lançado em maio de 2025), deslocando descoberta para vídeo curto, live commerce e afiliados.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="tabs-block" id="channel-tabs-root">
+          <div class="tabs-bar" role="tablist" aria-label="Comportamento de compra e tabela de canais">
+            <button type="button" role="tab" id="tab-comportamento" aria-selected="true">Sistemas de rotina e prova científica</button>
+            <button type="button" role="tab" id="tab-canais-tabela" aria-selected="false" tabindex="-1">Tabela completa de canais</button>
+          </div>
+
+          <div class="tab-panels">
+            <div role="tabpanel" id="panel-comportamento" aria-labelledby="tab-comportamento" tabindex="0">
+              <div class="tab-panel-inner">
+                <div class="behavior-grid">
+                  <article>
+                    <h3>De produtos isolados para sistemas de rotina</h3>
+                    <p style="margin-block-start: 10px;">A tese central da Mintel para 2026 e 2027 descreve a mudança de produtos unitários para sistemas integrados. O consumidor deixou de concentrar toda a rotina em uma única marca e passou a montar combinações próprias em torno de um objetivo concreto (longevidade da pele, proteção de barreira, saúde capilar ou bem-estar), unindo cosméticos tópicos, orientação especializada e suplementos. Em 2027, essa lógica responde diretamente à pressão tributária de cerca de 5%: quando o preço unitário aperta, vender combinações de rotina (limpeza, hidratação e proteção) aumenta o número de itens por cesta, especialmente no e-commerce e nas farmácias.</p>
+                  </article>
+                  <article>
+                    <h3>Prova científica, ingredientes e busca assistida por IA</h3>
+                    <p style="margin-block-start: 10px;">O comprador brasileiro ficou mais exigente diante de promessas genéricas. Mintel e Euromonitor apontam o avanço da beleza guiada por ingredientes ativos (como ácido hialurônico, vitamina C e niacinamida) e a cobrança por evidência clínica e rótulos claros. Ao mesmo tempo, o uso de assistentes de inteligência artificial na fase de pesquisa e comparação cresce de forma contínua. Nas categorias com dúvida técnica (como skincare e creme facial, que avançaram dois dígitos nas buscas), marcas que organizam fichas técnicas claras, benefícios mensuráveis e provas verificáveis atendem melhor tanto o consumidor quanto a recomendação algorítmica. Já nas categorias visuais ou de hábito diário (maquiagem, protetor solar e higiene básica), a escolha ocorre na demonstração em vídeo curto, na presença em marketplaces e na exposição dentro da farmácia.</p>
+                  </article>
+                </div>
+              </div>
+            </div>
+
+            <div role="tabpanel" id="panel-canais-tabela" aria-labelledby="tab-canais-tabela" hidden="until-found">
+              <div class="tab-panel-inner">
+                <div tabindex="0" role="region" aria-labelledby="cap-canais" class="table-wrapper">
+                  <table>
+                    <caption id="cap-canais">Comparativo completo dos canais de distribuição e descoberta em HPPC Brasil</caption>
+                    <thead>
+                      <tr>
+                        <th scope="col">Canal</th>
+                        <th scope="col">Peso e ritmo observados</th>
+                        <th scope="col">Fonte</th>
+                        <th scope="col">Papel na estratégia de 2027</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <th scope="row">Farmácias (Canal Farma)</th>
+                        <td>Concentra 36,3% do valor físico da cesta de Higiene e Beleza e cresce acima de 10% em valor. Redes associadas à Abrafarma superam R$ 130 bilhões e 12 mil lojas, com não medicamentos avançando mais de 11% ao ano e dermocosméticos presentes em mais de 20% das cestas</td>
+                        <td>NielsenIQ, Abrafarma e IQVIA (2025/2026)</td>
+                        <td>Centro de margem, skincare e proteção solar. Salas clínicas (vacinação e exames) levam fluxo recorrente para a loja, enquanto marcas próprias ganham espaço na prateleira</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Atacarejo (Cash &amp; Carry)</th>
+                        <td>Responde por 27,9% do valor físico, cobrindo cerca de 78% do sortimento de farmácias, com alta de 6% a 7,6% em valor</td>
+                        <td>NielsenIQ (2025/2026)</td>
+                        <td>Abastecimento familiar de alto giro (sabonete, desodorante, shampoo e embalagens maiores) em um ano de orçamento apertado</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Autosserviço tradicional (Super e Hipermercados)</th>
+                        <td>Responde por 27,3% do valor físico, crescendo no mesmo ritmo de 6% a 7,6%</td>
+                        <td>NielsenIQ (2025/2026)</td>
+                        <td>Compra semanal de rotina, perdendo espaço entre a especialização da farmácia e os preços do atacarejo</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">E-commerce e Marketplaces (Amazon, Mercado Livre, Shopee)</th>
+                        <td>Penetração superior a 30% dos lares brasileiros em HPPC, com ticket médio maior que o dobro do canal físico</td>
+                        <td>Kantar (2025/2026)</td>
+                        <td>Reposição planejada, kits de maior valor e comparação rápida de preço e avaliações</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Social Commerce (TikTok Shop)</th>
+                        <td>Lançado no Brasil em maio de 2025, com moda e beleza respondendo por cerca de 30% do volume transacionado na plataforma</td>
+                        <td>Cobertura de mercado (2025/2026)</td>
+                        <td>Descoberta impulsiva por vídeo curto, demonstração de textura ao vivo (live commerce) e escala via rede de criadores afiliados</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 5 -->
+    <section class="section band-paper-2" id="trimestres" aria-labelledby="h-trimestres">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="h-trimestres">Mapa trimestral de operação e gatilhos de revisão</h2>
+          <p class="section-intro">Selecione cada trimestre para cruzar categorias em alta, pressões externas, foco comercial e o sinal que indica quando ajustar a rota em 2027.</p>
+        </div>
+
+        <div id="quarter-tabs-root">
+          <div style="margin-block-end: 24px;">
+            <div class="segmented segmented--light" role="tablist" aria-label="Selecionar trimestre de 2027">
+              <button type="button" role="tab" id="tab-q1" aria-selected="true">Q1 (Jan a Mar)</button>
+              <button type="button" role="tab" id="tab-q2" aria-selected="false" tabindex="-1">Q2 (Abr a Jun)</button>
+              <button type="button" role="tab" id="tab-q3" aria-selected="false" tabindex="-1">Q3 (Jul a Set)</button>
+              <button type="button" role="tab" id="tab-q4" aria-selected="false" tabindex="-1">Q4 (Out a Dez)</button>
+            </div>
+          </div>
+
+          <div class="tab-panels">
+            <div role="tabpanel" id="panel-q1" aria-labelledby="tab-q1" tabindex="0">
+              <div class="quarter-card">
+                <div class="quarter-field">
+                  <h3>Categorias em alta</h3>
+                  <p>Protetor solar (pico em janeiro e fevereiro) e desodorante. Baixa em perfumaria.</p>
+                </div>
+                <div class="quarter-field">
+                  <h3>Fatores externos relevantes</h3>
+                  <p>Três pressões simultâneas em janeiro: virada da CBS e adaptação ao Split Payment, aperto doméstico (IPTU, IPVA, escola) e ondas de calor do Super El Niño até março.</p>
+                </div>
+                <div class="quarter-field" style="grid-column: 1 / -1;">
+                  <h3>Foco de planejamento (comercial e mídia)</h3>
+                  <p>Sustentar verba de proteção solar e desodorante durante o calor prolongado. Acompanhar elasticidade de volume logo após os primeiros reajustes de preço da CBS.</p>
+                </div>
+                <div class="quarter-signal">
+                  <h3>Sinal para revisar a rota no Q1</h3>
+                  <p>Queda de giro acima do esperado nas 6 primeiras semanas pós-reajuste ou avanço acelerado de marcas próprias na farmácia.</p>
+                </div>
+              </div>
+            </div>
+
+            <div role="tabpanel" id="panel-q2" aria-labelledby="tab-q2" hidden="until-found">
+              <div class="quarter-card">
+                <div class="quarter-field">
+                  <h3>Categorias em alta</h3>
+                  <p>Virada de hidratante facial e creme facial (sobe em maio e junho). Pulsos presenteáveis em perfume (Dia das Mães e Namorados). Vale de protetor solar e desodorante.</p>
+                </div>
+                <div class="quarter-field">
+                  <h3>Fatores externos relevantes</h3>
+                  <p>Transição do El Niño para neutralidade climática (risco de outono mais quente) e disputa de mídia no Dia das Mães.</p>
+                </div>
+                <div class="quarter-field" style="grid-column: 1 / -1;">
+                  <h3>Foco de planejamento (comercial e mídia)</h3>
+                  <p>Iniciar construção de demanda de cuidado facial em maio (antecedência de 4 a 8 semanas para o pico de julho), mantendo parte da verba flexível conforme a chegada real do frio. Reduzir pressão de mídia em proteção solar.</p>
+                </div>
+                <div class="quarter-signal">
+                  <h3>Sinal para revisar a rota no Q2</h3>
+                  <p>Temperatura acima da média em maio atrasando a busca por hidratante facial nas regiões Sul e Sudeste.</p>
+                </div>
+              </div>
+            </div>
+
+            <div role="tabpanel" id="panel-q3" aria-labelledby="tab-q3" hidden="until-found">
+              <div class="quarter-card">
+                <div class="quarter-field">
+                  <h3>Categorias em alta</h3>
+                  <p>Pico de inverno em hidratante facial e creme facial (julho e agosto), pulso de hidratante corporal e shampoo. Retomada gradual de protetor solar em agosto e setembro.</p>
+                </div>
+                <div class="quarter-field">
+                  <h3>Fatores externos relevantes</h3>
+                  <p>Pressão contínua de juros (Selic a 13%) sobre capital de giro no varejo. Janela regulatória da ANVISA (RDC nº 629/2022 exige registro prévio e testes in vivo para novos protetores solares).</p>
+                </div>
+                <div class="quarter-field" style="grid-column: 1 / -1;">
+                  <h3>Foco de planejamento (comercial e mídia)</h3>
+                  <p>Capturar o pico de vendas de cuidado facial em julho e agosto. Em setembro, direcionar atenção e estoque para o ciclo de verão e garantir aprovações regulatórias de lançamentos solares.</p>
+                </div>
+                <div class="quarter-signal">
+                  <h3>Sinal para revisar a rota no Q3</h3>
+                  <p>Desaceleração de vendas ao consumidor em dermocosméticos no canal farma ou atraso de registro sanitário para linhas de verão.</p>
+                </div>
+              </div>
+            </div>
+
+            <div role="tabpanel" id="panel-q4" aria-labelledby="tab-q4" hidden="until-found">
+              <div class="quarter-card">
+                <div class="quarter-field">
+                  <h3>Categorias em alta</h3>
+                  <p>Teto do ano em protetor solar (novembro e dezembro), hidratante corporal (novembro), skincare (novembro e dezembro), perfume (novembro e dezembro) e maquiagem (outubro e dezembro). Vale de hidratante facial em dezembro.</p>
+                </div>
+                <div class="quarter-field">
+                  <h3>Fatores externos relevantes</h3>
+                  <p>Leilão de mídia e comissões de criadores no pico anual (disputa simultânea de TikTok Shop, Mercado Livre, Amazon, Shopee e redes de farmácias). Injeção do 13º salário.</p>
+                </div>
+                <div class="quarter-field" style="grid-column: 1 / -1;">
+                  <h3>Foco de planejamento (comercial e mídia)</h3>
+                  <p>Construir consideração de verão em outubro e concentrar kits de rotina e ofertas de valor em novembro e dezembro, protegendo margem líquida pós-comissão nos marketplaces.</p>
+                </div>
+                <div class="quarter-signal">
+                  <h3>Sinal para revisar a rota no Q4</h3>
+                  <p>Custo por aquisição em afiliados e marketplaces reduzindo a margem da Black Friday frente ao ganho real de volume.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <details class="disclosure">
+          <summary>Ver os quatro trimestres lado a lado em tabela única</summary>
+          <div class="disclosure-body">
+            <div tabindex="0" role="region" aria-labelledby="cap-q-all" class="table-wrapper">
+              <table>
+                <caption id="cap-q-all">Visão consolidada dos quatro trimestres de 2027</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Trimestre</th>
+                    <th scope="col">Categorias em alta</th>
+                    <th scope="col">Fatores externos relevantes</th>
+                    <th scope="col">Foco comercial e de mídia</th>
+                    <th scope="col">Sinal para revisar a rota</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Q1 (Jan a Mar)</th>
+                    <td>Protetor solar (pico em jan e fev) e desodorante. Baixa em perfumaria</td>
+                    <td>Três pressões em janeiro: virada da CBS e Split Payment, IPTU/IPVA/escola e ondas de calor do Super El Niño até março</td>
+                    <td>Sustentar verba de proteção solar e desodorante no calor prolongado e acompanhar elasticidade pós-reajuste da CBS</td>
+                    <td>Queda de giro nas 6 primeiras semanas pós-reajuste ou avanço de marcas próprias na farmácia</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Q2 (Abr a Jun)</th>
+                    <td>Virada de hidratante e creme facial (mai e jun). Perfume (Mães e Namorados). Vale de sol e desodorante</td>
+                    <td>Transição do El Niño para neutralidade (risco de outono quente) e disputa de mídia no Dia das Mães</td>
+                    <td>Construir demanda de cuidado facial em maio (4 a 8 semanas antes de julho) com verba flexível à chegada do frio</td>
+                    <td>Temperatura acima da média em maio atrasando buscas por hidratante facial no Sul e Sudeste</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Q3 (Jul a Set)</th>
+                    <td>Pico de inverno em hidratante e creme facial (jul e ago), pulso de corporal e shampoo. Retomada de sol em ago e set</td>
+                    <td>Selic a 13% no capital de giro do varejo e prazo de registro prévio da ANVISA (RDC nº 629/2022) para solares</td>
+                    <td>Capturar pico facial em jul e ago. Em set, virar estoque e atenção para o verão e garantir aprovações regulatórias</td>
+                    <td>Desaceleração de vendas ao consumidor em dermocosméticos na farmácia ou atraso regulatório</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Q4 (Out a Dez)</th>
+                    <td>Teto anual em protetor solar, hidratante corporal, skincare, perfume e maquiagem (out e dez). Vale facial em dez</td>
+                    <td>Leilão de mídia e comissões no pico anual (TikTok Shop, Mercado Livre, Amazon, Shopee e farmácias) e 13º salário</td>
+                    <td>Construir consideração de verão em outubro e focar kits de rotina em nov e dez protegendo margem pós-comissão</td>
+                    <td>Custo por aquisição em afiliados e marketplaces reduzindo a margem da Black Friday</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 6 -->
+    <section class="closing band-dark" id="plano-fechado" aria-labelledby="h-fechamento">
+      <svg class="closing-sun" viewBox="0 0 400 400" aria-hidden="true">
+        <circle cx="220" cy="220" r="190" fill="none" stroke="#D9456C" stroke-width="28"/>
+        <circle cx="220" cy="220" r="138" fill="none" stroke="#D19977" stroke-width="24"/>
+        <circle cx="220" cy="220" r="88" fill="#FFDEA6"/>
+      </svg>
+
+      <div class="wrap closing-inner">
+        <div class="section-head">
+          <h2 id="h-fechamento">Como usar esta leitura ao longo de 2027</h2>
+          <p class="section-intro">Esta leitura usa só dados públicos e chega enquanto você fecha o planejamento de 2027. Use o que for útil, sem nenhum compromisso.</p>
+        </div>
+
+        <p style="color: var(--color-band-muted);">O plano fecha agora, mas a rota muda durante o ano. O mapa trimestral aponta quatro momentos em que 2027 pode se afastar do previsto: o giro depois da virada da CBS em janeiro, a temperatura de maio, o ritmo dos dermocosméticos na farmácia no terceiro trimestre e a margem da Black Friday. Nesses momentos, a leitura pública ganha precisão quando cruza com os dados internos das suas marcas.</p>
+
+        <h3 style="margin-block-start: 40px;">O que os seus dados internos acrescentam a esta leitura</h3>
+
+        <div class="fronts-grid" style="margin-block-start: 24px;">
+          <div class="front-item">
+            <span class="front-num">01</span>
+            <h3>Histórico interno de sell-in e sell-out</h3>
+            <p>Cruzar venda para o varejo e venda ao consumidor final para separar quanto dos picos de novembro e dezembro vem de procura orgânica e quanto depende de desconto e verba promocional.</p>
+          </div>
+          <div class="front-item">
+            <span class="front-num">02</span>
+            <h3>Painéis de consumo e varejo</h3>
+            <p>Se você já assina painéis como Kantar Worldpanel, NielsenIQ ou IQVIA, cruzá-los com esta leitura para medir frequência de compra, penetração por classe social, tamanho de cesta e perda ou ganho real frente a marcas próprias em cada subcategoria.</p>
+          </div>
+          <div class="front-item">
+            <span class="front-num">03</span>
+            <h3>Reforma Tributária no preço de prateleira</h3>
+            <p>A partir da classificação fiscal que o seu time tributário já tem, ler como a redução de 60% e a alíquota padrão da CBS afetam preço, repasse e giro em cada canal em 2027.</p>
+          </div>
+          <div class="front-item">
+            <span class="front-num">04</span>
+            <h3>Abertura regional de demanda e clima</h3>
+            <p>Desdobrar o calendário por praça, já que Norte e Nordeste mantêm calor constante e suavizam o vale de inverno em proteção solar e desodorante, enquanto Sul e Sudeste amplificam o pico de inverno em hidratação facial e corporal.</p>
+          </div>
+        </div>
+
+        <div class="closing-cta-box">
+          <p>A Meridiem Inc. é um Growth Partner com foco em soluções de inteligência. Conectamos mercado, negócio e comportamento para transformar informação em decisões de crescimento.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>Meridiem Inc. | Inteligência para decidir, com clareza.</span>
+      <span>Estudo setorial HPPC Brasil 2027 | Coleta pública consolidada em dezembro de 2026</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const MONTHS = ["Jan", "Fev", "Mar", "Abr", "Mai", "Jun", "Jul", "Ago", "Set", "Out", "Nov", "Dez"];
+
+      const SERIES = [
+        { key: "protetor", label: "Protetor solar", cycle: "verao", color: "#FFDEA6", dashed: false, values: [127.1, 112.0, 94.2, 79.8, 73.0, 70.7, 87.6, 99.2, 104.7, 97.7, 128.3, 138.7] },
+        { key: "desodorante", label: "Desodorante", cycle: "verao", color: "#D19977", dashed: false, values: [104.6, 108.9, 106.9, 107.8, 92.0, 86.0, 89.5, 101.5, 98.7, 93.8, 109.7, 100.9] },
+        { key: "hidFacial", label: "Hidratante facial", cycle: "inverno", color: "#D9456C", dashed: false, values: [93.1, 88.0, 88.4, 89.0, 100.9, 109.3, 121.8, 117.1, 104.4, 91.1, 108.1, 83.2] },
+        { key: "cremeFacial", label: "Creme facial", cycle: "inverno", color: "#EF6A8C", dashed: false, values: [91.0, 89.9, 90.8, 89.8, 102.0, 106.4, 120.5, 114.3, 104.4, 93.5, 106.3, 86.4] },
+        { key: "hidCorporal", label: "Hidratante corporal", cycle: "inverno", color: "#EBCFA4", dashed: false, values: [92.1, 89.0, 90.1, 93.2, 96.8, 94.9, 108.4, 110.0, 102.1, 96.7, 121.1, 108.5] },
+        { key: "skincare", label: "Skincare", cycle: "datas", color: "#8EB2FF", dashed: false, values: [110.0, 103.9, 100.2, 101.8, 94.3, 107.1, 99.8, 94.3, 87.6, 71.3, 112.8, 125.5] },
+        { key: "perfume", label: "Perfume", cycle: "datas", color: "#8EB2FF", dashed: false, values: [85.4, 85.2, 95.9, 99.3, 106.4, 103.4, 101.9, 102.0, 97.9, 96.3, 114.3, 118.1] },
+        { key: "maquiagem", label: "Maquiagem", cycle: "datas", color: "#D9456C", dashed: false, values: [92.9, 107.4, 84.0, 85.0, 83.3, 106.6, 98.3, 86.7, 91.4, 145.1, 106.8, 118.9] },
+        { key: "shampoo", label: "Shampoo", cycle: "perene", color: "#D19977", dashed: true, values: [101.5, 99.9, 98.8, 97.1, 95.1, 97.3, 105.9, 102.3, 97.9, 94.6, 108.7, 101.4] },
+        { key: "sabonete", label: "Sabonete", cycle: "perene", color: "#D5DCF3", dashed: true, values: [100.4, 98.1, 100.5, 100.0, 98.5, 92.6, 104.2, 101.6, 98.9, 94.8, 108.3, 103.3] }
+      ];
+
+      const YOY_DATA = [
+        { label: "Skincare", val: 30.4 },
+        { label: "Creme facial", val: 13.7 },
+        { label: "Hidratante facial", val: 12.9 },
+        { label: "Shampoo", val: 11.8 },
+        { label: "Desodorante", val: 10.0 },
+        { label: "Perfume", val: 8.2 },
+        { label: "Hidratante corporal", val: 7.9 },
+        { label: "Sabonete", val: 7.3 },
+        { label: "Protetor solar", val: 0.0 },
+        { label: "Maquiagem", val: -0.6 }
+      ];
+
+      /* 1. Nav sólida na rolagem + seção ativa */
+      const nav = document.getElementById("site-nav");
+      const navLinks = Array.from(document.querySelectorAll(".nav-links a"));
+      const sections = navLinks.map(a => document.querySelector(a.getAttribute("href"))).filter(Boolean);
+
+      function updateNav() {
+        nav.classList.toggle("solid", window.scrollY > 8);
+      }
+      window.addEventListener("scroll", updateNav, { passive: true });
+      updateNav();
+
+      if ("IntersectionObserver" in window) {
+        const secObs = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            const id = "#" + entry.target.id;
+            navLinks.forEach(a => a.setAttribute("aria-current", a.getAttribute("href") === id ? "true" : "false"));
+          });
+        }, { rootMargin: "-35% 0px -55% 0px" });
+        sections.forEach(s => secObs.observe(s));
+      }
+
+      /* 2. Gráfico principal interativo no Hero */
+      const heroSvg = document.getElementById("hero-svg");
+      const heroReadout = document.getElementById("hero-readout");
+      const heroLegend = document.getElementById("hero-legend");
+      const heroModeTabs = Array.from(document.querySelectorAll("#hero-chart-tabs [role='tab']"));
+
+      const HERO_MODES = {
+        all: ["protetor", "hidFacial", "perfume", "shampoo"],
+        climate: ["protetor", "hidFacial"],
+        retail: ["perfume", "shampoo"]
+      };
+
+      let activeHeroMode = "all";
+      let activeMonthIndex = 11;
+
+      function fmtBR(n) {
+        return n.toFixed(1).replace(".", ",");
+      }
+
+      function renderHeroChart() {
+        const W = 1000, H = 300;
+        const padL = 52, padR = 24, padT = 22, padB = 42;
+        const plotW = W - padL - padR;
+        const plotH = H - padT - padB;
+        const minY = 65, maxY = 148;
+
+        const xAt = (i) => padL + (i / 11) * plotW;
+        const yAt = (v) => padT + ((maxY - v) / (maxY - minY)) * plotH;
+
+        const keys = HERO_MODES[activeHeroMode];
+        const activeSeries = keys.map(k => SERIES.find(s => s.key === k));
+
+        let html = "";
+
+        /* Faixa de destaque El Niño Q1-Q2 no modo clima */
+        if (activeHeroMode === "climate") {
+          const x0 = xAt(0), x2 = xAt(2), x5 = xAt(5);
+          html += `<rect x="${x0}" y="${padT}" width="${x2 - x0}" height="${plotH}" fill="rgba(255, 222, 166, 0.12)"/>`;
+          html += `<text x="${x0 + 8}" y="${padT + 16}" fill="#FFDEA6" font-family="Calibri, Carlito, sans-serif" font-size="12" font-weight="700">El Niño forte (Q1)</text>`;
+          html += `<rect x="${x2}" y="${padT}" width="${x5 - x2}" height="${plotH}" fill="rgba(209, 153, 119, 0.08)"/>`;
+          html += `<text x="${x2 + 8}" y="${padT + 16}" fill="#D5DCF3" font-family="Calibri, Carlito, sans-serif" font-size="12">Transição neutralidade (Abr-Jun)</text>`;
+        }
+
+        /* Grades horizontais */
+        [70, 88, 100, 112, 130, 145].forEach((tick) => {
+          const y = yAt(tick);
+          const isBase = tick === 100;
+          const isCut = tick === 88 || tick === 112;
+          html += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="${isBase ? "#FFDEA6" : "rgba(213, 220, 243, 0.16)"}" stroke-width="${isBase ? 1.4 : 1}" ${isCut ? 'stroke-dasharray="4 4"' : ""}/>`;
+          html += `<text x="${padL - 10}" y="${y + 4}" text-anchor="end" fill="${isBase ? "#FFDEA6" : "#D5DCF3"}" font-family="Calibri, Carlito, sans-serif" font-size="12">${tick}</text>`;
+        });
+
+        /* Linha vertical do mês selecionado */
+        const selX = xAt(activeMonthIndex);
+        html += `<line x1="${selX}" y1="${padT}" x2="${selX}" y2="${H - padB}" stroke="#FFDEA6" stroke-width="1" stroke-dasharray="3 3"/>`;
+
+        /* Curvas */
+        activeSeries.forEach((s) => {
+          const d = s.values.map((v, i) => `${i === 0 ? "M" : "L"}${xAt(i).toFixed(1)},${yAt(v).toFixed(1)}`).join(" ");
+          html += `<path d="${d}" fill="none" stroke="${s.color}" stroke-width="3" ${s.dashed ? 'stroke-dasharray="7 5"' : ""} stroke-linejoin="round" stroke-linecap="round"/>`;
+          s.values.forEach((v, i) => {
+            const r = i === activeMonthIndex ? 6 : 3.5;
+            html += `<circle cx="${xAt(i).toFixed(1)}" cy="${yAt(v).toFixed(1)}" r="${r}" fill="${i === activeMonthIndex ? "#01135A" : s.color}" stroke="${s.color}" stroke-width="2"/>`;
+          });
+        });
+
+        /* Eixo X e zonas clicáveis por mês */
+        const colW = plotW / 11;
+        MONTHS.forEach((m, i) => {
+          const cx = xAt(i);
+          const active = i === activeMonthIndex;
+          html += `<text x="${cx}" y="${H - 14}" text-anchor="middle" fill="${active ? "#FFDEA6" : "#D5DCF3"}" font-family="Arial, Arimo, sans-serif" font-weight="${active ? "700" : "400"}" font-size="13">${m}</text>`;
+          html += `<rect class="month-hit" data-month="${i}" x="${(cx - colW / 2).toFixed(1)}" y="${padT}" width="${colW.toFixed(1)}" height="${plotH + 34}" fill="transparent" style="cursor:pointer"/>`;
+        });
+
+        heroSvg.innerHTML = html;
+
+        /* Atualiza legenda e leitura */
+        heroLegend.innerHTML = activeSeries.map(s => {
+          const sw = s.dashed
+            ? `<span class="legend-swatch legend-swatch--dashed" style="color:${s.color}"></span>`
+            : `<span class="legend-swatch" style="background:${s.color}"></span>`;
+          return `<span class="legend-item">${sw}${s.label}</span>`;
+        }).join("");
+
+        const monthLabel = activeMonthIndex === 11 ? "Dezembro (média 2024 e 2025)" : MONTHS[activeMonthIndex] + " (média 2024 a 2026)";
+        const summary = activeSeries.map(s => `${s.label} ${fmtBR(s.values[activeMonthIndex])}`).join(" | ");
+        heroReadout.innerHTML = `<span><strong>${monthLabel}:</strong> ${summary}</span><span>Base 100 = média anual | Alta &ge; 112 | Baixa &lt; 88</span>`;
+      }
+
+      heroSvg.addEventListener("mouseover", (e) => {
+        const hit = e.target.closest(".month-hit");
+        if (!hit) return;
+        const idx = Number(hit.dataset.month);
+        if (idx !== activeMonthIndex) {
+          activeMonthIndex = idx;
+          renderHeroChart();
+        }
+      });
+
+      heroSvg.addEventListener("click", (e) => {
+        const hit = e.target.closest(".month-hit");
+        if (!hit) return;
+        activeMonthIndex = Number(hit.dataset.month);
+        renderHeroChart();
+      });
+
+      heroModeTabs.forEach((tab) => {
+        tab.addEventListener("click", () => {
+          activeHeroMode = tab.dataset.mode;
+          heroModeTabs.forEach((t) => {
+            const sel = t === tab;
+            t.setAttribute("aria-selected", sel ? "true" : "false");
+            t.tabIndex = sel ? 0 : -1;
+          });
+          renderHeroChart();
+        });
+      });
+
+      renderHeroChart();
+
+      /* 3. Gráfico YoY (2026 vs 2025) */
+      const yoySvg = document.getElementById("yoy-svg");
+      (function renderYoY() {
+        const zeroX = 188;
+        const scale = 9.2;
+        let out = `<line x1="${zeroX}" y1="8" x2="${zeroX}" y2="286" stroke="#12307D" stroke-width="1.2"/>`;
+        YOY_DATA.forEach((d, idx) => {
+          const y = 16 + idx * 27;
+          const isNeg = d.val < 0;
+          const isFlat = d.val === 0;
+          const w = Math.max(Math.abs(d.val) * scale, isFlat ? 3 : 5);
+          const x = isNeg ? zeroX - w : zeroX;
+          const color = d.val >= 12 ? "#12307D" : (d.val > 0 ? "#415385" : "#C63A60");
+          const labelTxt = (d.val > 0 ? "+" : "") + fmtBR(d.val) + "%";
+          out += `<text x="${zeroX - 12}" y="${y + 13}" text-anchor="end" fill="#12307D" font-family="Calibri, Carlito, sans-serif" font-size="13">${d.label}</text>`;
+          out += `<rect x="${x.toFixed(1)}" y="${y}" width="${w.toFixed(1)}" height="17" fill="${color}"/>`;
+          out += `<text x="${(isNeg ? zeroX + 8 : zeroX + w + 8).toFixed(1)}" y="${y + 13}" fill="${d.val <= 0 ? "#C63A60" : "#12307D"}" font-family="Calibri, Carlito, sans-serif" font-size="13" font-weight="700">${labelTxt}</text>`;
+        });
+        yoySvg.innerHTML = out;
+      })();
+
+      /* 4. Matriz Heatmap interativa */
+      const heatmapBody = document.getElementById("heatmap-body");
+      const heatmapTabs = Array.from(document.querySelectorAll("#heatmap-tabs [role='tab']"));
+
+      function heatClass(v) {
+        if (v >= 125) return "heat-peak";
+        if (v >= 112) return "heat-high";
+        if (v >= 105) return "heat-warm";
+        if (v < 88) return "heat-low";
+        return "heat-mid";
+      }
+
+      heatmapBody.innerHTML = SERIES.map((s) => {
+        const cells = s.values.map(v => `<td class="${heatClass(v)}">${fmtBR(v)}</td>`).join("");
+        return `<tr data-cycle="${s.cycle}"><th scope="row">${s.label}</th>${cells}</tr>`;
+      }).join("");
+
+      heatmapTabs.forEach((tab) => {
+        tab.addEventListener("click", () => {
+          const cycle = tab.dataset.cycle;
+          heatmapTabs.forEach((t) => {
+            const sel = t === tab;
+            t.setAttribute("aria-selected", sel ? "true" : "false");
+            t.tabIndex = sel ? 0 : -1;
+          });
+          heatmapBody.querySelectorAll("tr").forEach((tr) => {
+            tr.classList.toggle("is-dimmed", cycle !== "all" && tr.dataset.cycle !== cycle);
+          });
+        });
+      });
+
+      /* 5. Tabs acessíveis com hidden="until-found" + sincronização beforematch */
+      function initTabs(rootSelector) {
+        const root = document.querySelector(rootSelector);
+        if (!root) return;
+        const tablist = root.querySelector('[role="tablist"]');
+        const tabs = Array.from(tablist.querySelectorAll('[role="tab"]'));
+        const panels = Array.from(root.querySelectorAll('[role="tabpanel"]'));
+
+        function selectTab(targetTab, moveFocus) {
+          const idx = tabs.indexOf(targetTab);
+          if (idx === -1) return;
+          tabs.forEach((t, i) => {
+            const sel = i === idx;
+            t.setAttribute("aria-selected", sel ? "true" : "false");
+            t.tabIndex = sel ? 0 : -1;
+          });
+          panels.forEach((p, i) => {
+            if (i === idx) {
+              p.removeAttribute("hidden");
+              p.setAttribute("tabindex", "0");
+            } else {
+              p.hidden = "until-found";
+              p.removeAttribute("tabindex");
+            }
+          });
+          if (moveFocus) {
+            targetTab.focus();
+            targetTab.scrollIntoView({ block: "nearest", inline: "nearest" });
+          }
+        }
+
+        tabs.forEach((t) => {
+          t.addEventListener("click", () => selectTab(t, false));
+          t.addEventListener("keydown", (e) => {
+            const i = tabs.indexOf(t);
+            let next = null;
+            if (e.key === "ArrowRight") next = tabs[(i + 1) % tabs.length];
+            else if (e.key === "ArrowLeft") next = tabs[(i - 1 + tabs.length) % tabs.length];
+            else if (e.key === "Home") next = tabs[0];
+            else if (e.key === "End") next = tabs[tabs.length - 1];
+            if (next) {
+              e.preventDefault();
+              selectTab(next, true);
+            }
+          });
+        });
+
+        /* Sincroniza tab ativa quando Ctrl+F encontra texto oculto com hidden="until-found" */
+        root.addEventListener("beforematch", (e) => {
+          const panel = e.target.closest('[role="tabpanel"]');
+          if (!panel) return;
+          const tab = root.querySelector(`#${CSS.escape(panel.getAttribute("aria-labelledby"))}`);
+          if (tab) selectTab(tab, false);
+        });
+      }
+
+      initTabs("#channel-tabs-root");
+      initTabs("#quarter-tabs-root");
+
+      /* Teclado em controles segmentados sem painéis (Hero e Heatmap) */
+      ["#hero-chart-tabs", "#heatmap-tabs"].forEach((sel) => {
+        const bar = document.querySelector(sel);
+        if (!bar) return;
+        const tabs = Array.from(bar.querySelectorAll('[role="tab"]'));
+        tabs.forEach((t) => {
+          t.addEventListener("keydown", (e) => {
+            const i = tabs.indexOf(t);
+            let next = null;
+            if (e.key === "ArrowRight") next = tabs[(i + 1) % tabs.length];
+            else if (e.key === "ArrowLeft") next = tabs[(i - 1 + tabs.length) % tabs.length];
+            else if (e.key === "Home") next = tabs[0];
+            else if (e.key === "End") next = tabs[tabs.length - 1];
+            if (next) {
+              e.preventDefault();
+              next.click();
+              next.focus();
+            }
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
